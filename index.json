@@ -747,6 +747,145 @@
       ]
     },
     {
+      "id": "saisie-temps",
+      "name": {
+        "en": "Time sheet",
+        "fr": "Saisie de temps"
+      },
+      "description": {
+        "en": "Daily time entry with a timer, exported to the Google Sheets timesheet and as Jira worklogs, weekly Slack reports, and the time your agents spent on each subject.",
+        "fr": "Saisie de temps quotidienne avec chrono, exportée vers la timesheet Google Sheets et en worklogs Jira, rapports Slack de la semaine, et le temps passé par vos agents sur chaque sujet."
+      },
+      "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CiAgPHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCIgcng9IjExMCIgcnk9IjExMCIgZmlsbD0iIzViOGRlZiIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI2MiIgcj0iMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjYiLz4KICA8IS0tIGFpZ3VpbGxlcyAtLT4KICA8bGluZSB4MT0iMjU2IiB5MT0iMjYyIiB4Mj0iMjU2IiB5Mj0iMTcwIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSIyNTYiIHkxPSIyNjIiIHgyPSIzMjQiIHkyPSIyOTAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjYyIiByPSIyMCIgZmlsbD0iI2ZmZmZmZiIvPgogIDwhLS0gYm91dG9uIGR1IGNocm9ubyAtLT4KICA8cmVjdCB4PSIyMjYiIHk9Ijc0IiB3aWR0aD0iNjAiIGhlaWdodD0iMzQiIHJ4PSIxMiIgZmlsbD0iI2ZmZmZmZiIvPgo8L3N2Zz4K",
+      "repository": "https://github.com/sebastien-akki/squadron-saisie-temps",
+      "version": "0.2.0",
+      "commit": "b2707031044b9e2d4d89b37a2da67e7fa38835df",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/saisie-temps-0.2.0/saisie-temps-0.2.0.tar.gz",
+      "sha256": "6967c7a228b604e10eb0dc7d1d42e7594705f60ddf408076919c9f4cbf871bd7",
+      "squadron": ">=0.56.0",
+      "permissions": {
+        "network": [
+          "oauth2.googleapis.com",
+          "sheets.googleapis.com",
+          "www.googleapis.com",
+          "slack.com"
+        ],
+        "agents": [
+          "activity"
+        ],
+        "projects": [
+          "read"
+        ]
+      },
+      "changelog": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-24",
+          "notes": {
+            "en": [
+              "Weekly export › Jira sends the week's time on Jira tickets as worklogs, one per ticket and day; a second send updates or deletes them.",
+              "Jira sites are accounts in the extension's settings, next to the Google client, whose server is now `oauth2.googleapis.com`."
+            ],
+            "fr": [
+              "Export hebdomadaire › Jira envoie le temps de la semaine passé sur des tickets Jira en worklogs, un par ticket et par jour ; un nouvel envoi les met à jour ou les supprime.",
+              "Les sites Jira sont des comptes dans les réglages de l’extension, à côté du client Google, dont le serveur est désormais `oauth2.googleapis.com`."
+            ]
+          }
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-11-20",
+          "notes": {
+            "en": [
+              "First version in Squadron: the week's entries, the timer, the Google Sheets timesheet export and import, and the Slack report, as in the desktop app.",
+              "The time your Squadron agents spent on each subject is proposed for the week; nothing is charged until you click Add.",
+              "Your Google Calendar meetings of the week, to charge in one click.",
+              "A day takes `1h30`, `45min` or `9h-10h30` as well as a fraction of a day.",
+              "A Month page: the calendar of your daily totals and the month's summary by project and subject.",
+              "Optional timesheet export every Friday at the hour you choose.",
+              "Takes over the desktop app's data from its files.",
+              "The panel, its messages and the notifications follow the system language: English or French."
+            ],
+            "fr": [
+              "Première version dans Squadron : la saisie de la semaine, le chrono, l’export et l’import de la timesheet Google Sheets, et le rapport Slack, comme dans l’application de bureau.",
+              "Le temps passé par vos agents Squadron sur chaque sujet est proposé pour la semaine ; rien n’est imputé avant votre clic sur Ajouter.",
+              "Vos réunions Google Agenda de la semaine, à imputer en un clic.",
+              "Un jour accepte `1h30`, `45min` ou `9h-10h30` en plus d’une fraction de journée.",
+              "Une page Mois : le calendrier de vos totaux par jour et la synthèse du mois par projet et par sujet.",
+              "Export de la timesheet chaque vendredi à l’heure choisie, en option.",
+              "Reprend les données de l’application de bureau depuis ses fichiers.",
+              "Le panneau, ses messages et les notifications suivent la langue du système : anglais ou français."
+            ]
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "commit": "b2707031044b9e2d4d89b37a2da67e7fa38835df",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/saisie-temps-0.2.0/saisie-temps-0.2.0.tar.gz",
+          "sha256": "6967c7a228b604e10eb0dc7d1d42e7594705f60ddf408076919c9f4cbf871bd7",
+          "squadron": ">=0.56.0",
+          "permissions": {
+            "network": [
+              "oauth2.googleapis.com",
+              "sheets.googleapis.com",
+              "www.googleapis.com",
+              "slack.com"
+            ],
+            "agents": [
+              "activity"
+            ],
+            "projects": [
+              "read"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.2.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "Weekly export › Jira sends the week's time on Jira tickets as worklogs, one per ticket and day; a second send updates or deletes them.",
+                  "Jira sites are accounts in the extension's settings, next to the Google client, whose server is now `oauth2.googleapis.com`."
+                ],
+                "fr": [
+                  "Export hebdomadaire › Jira envoie le temps de la semaine passé sur des tickets Jira en worklogs, un par ticket et par jour ; un nouvel envoi les met à jour ou les supprime.",
+                  "Les sites Jira sont des comptes dans les réglages de l’extension, à côté du client Google, dont le serveur est désormais `oauth2.googleapis.com`."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-20",
+              "notes": {
+                "en": [
+                  "First version in Squadron: the week's entries, the timer, the Google Sheets timesheet export and import, and the Slack report, as in the desktop app.",
+                  "The time your Squadron agents spent on each subject is proposed for the week; nothing is charged until you click Add.",
+                  "Your Google Calendar meetings of the week, to charge in one click.",
+                  "A day takes `1h30`, `45min` or `9h-10h30` as well as a fraction of a day.",
+                  "A Month page: the calendar of your daily totals and the month's summary by project and subject.",
+                  "Optional timesheet export every Friday at the hour you choose.",
+                  "Takes over the desktop app's data from its files.",
+                  "The panel, its messages and the notifications follow the system language: English or French."
+                ],
+                "fr": [
+                  "Première version dans Squadron : la saisie de la semaine, le chrono, l’export et l’import de la timesheet Google Sheets, et le rapport Slack, comme dans l’application de bureau.",
+                  "Le temps passé par vos agents Squadron sur chaque sujet est proposé pour la semaine ; rien n’est imputé avant votre clic sur Ajouter.",
+                  "Vos réunions Google Agenda de la semaine, à imputer en un clic.",
+                  "Un jour accepte `1h30`, `45min` ou `9h-10h30` en plus d’une fraction de journée.",
+                  "Une page Mois : le calendrier de vos totaux par jour et la synthèse du mois par projet et par sujet.",
+                  "Export de la timesheet chaque vendredi à l’heure choisie, en option.",
+                  "Reprend les données de l’application de bureau depuis ses fichiers.",
+                  "Le panneau, ses messages et les notifications suivent la langue du système : anglais ou français."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "sentry",
       "name": {
         "en": "Sentry",
