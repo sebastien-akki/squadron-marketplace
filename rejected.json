@@ -1,1 +1,7 @@
-{}
+{
+  "envs@0.2.0": {
+    "commit": "3fda550d2855cc3326debc2a0153f13c4d191694",
+    "error": "CHANGELOG.md:3: no HTML and no images\nCHANGELOG.fr.md:3: no HTML and no images",
+    "at": "2026-11-30"
+  }
+}
