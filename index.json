@@ -1623,18 +1623,30 @@
         "fr": "Thème Matrix"
       },
       "description": {
-        "en": "Phosphor green on black, green code raining over Squadron, and a Digital rain panel. Pick it in Settings › Theme.",
-        "fr": "Du vert phosphore sur fond noir, une pluie de code verte sur Squadron, et un panneau Pluie de code. Choisissez-le dans Réglages › Thème."
+        "en": "Phosphor green on black, with green code raining over Squadron. Pick it in Settings › Theme.",
+        "fr": "Du vert phosphore sur fond noir, avec une pluie de code verte sur Squadron. Choisissez-le dans Réglages › Thème."
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiMwMzBhMDUiLz48ZyBmaWxsPSIjMDBmZjQxIj48cmVjdCB4PSI3IiB5PSI2IiB3aWR0aD0iMTAiIGhlaWdodD0iNSIgcng9IjEiIG9wYWNpdHk9Ii4yNSIvPjxyZWN0IHg9IjciIHk9IjE0IiB3aWR0aD0iMTAiIGhlaWdodD0iNSIgcng9IjEiIG9wYWNpdHk9Ii40NSIvPjxyZWN0IHg9IjciIHk9IjIyIiB3aWR0aD0iMTAiIGhlaWdodD0iNSIgcng9IjEiIG9wYWNpdHk9Ii43Ii8+PHJlY3QgeD0iNyIgeT0iMzAiIHdpZHRoPSIxMCIgaGVpZ2h0PSI1IiByeD0iMSIgb3BhY2l0eT0iLjkiLz48cmVjdCB4PSIyMCIgeT0iMTgiIHdpZHRoPSIxMCIgaGVpZ2h0PSI1IiByeD0iMSIgb3BhY2l0eT0iLjMiLz48cmVjdCB4PSIyMCIgeT0iMjYiIHdpZHRoPSIxMCIgaGVpZ2h0PSI1IiByeD0iMSIgb3BhY2l0eT0iLjU1Ii8+PHJlY3QgeD0iMjAiIHk9IjM0IiB3aWR0aD0iMTAiIGhlaWdodD0iNSIgcng9IjEiIG9wYWNpdHk9Ii44Ii8+PHJlY3QgeD0iMjAiIHk9IjQyIiB3aWR0aD0iMTAiIGhlaWdodD0iNSIgcng9IjEiLz48cmVjdCB4PSIzMyIgeT0iMiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjUiIHJ4PSIxIiBvcGFjaXR5PSIuMyIvPjxyZWN0IHg9IjMzIiB5PSIxMCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjUiIHJ4PSIxIiBvcGFjaXR5PSIuNiIvPjxyZWN0IHg9IjMzIiB5PSI0MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjUiIHJ4PSIxIiBvcGFjaXR5PSIuMjUiLz48cmVjdCB4PSIzMyIgeT0iNDgiIHdpZHRoPSIxMCIgaGVpZ2h0PSI1IiByeD0iMSIgb3BhY2l0eT0iLjU1Ii8+PHJlY3QgeD0iNDYiIHk9IjIyIiB3aWR0aD0iMTAiIGhlaWdodD0iNSIgcng9IjEiIG9wYWNpdHk9Ii4zIi8+PHJlY3QgeD0iNDYiIHk9IjMwIiB3aWR0aD0iMTAiIGhlaWdodD0iNSIgcng9IjEiIG9wYWNpdHk9Ii41NSIvPjxyZWN0IHg9IjQ2IiB5PSIzOCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjUiIHJ4PSIxIiBvcGFjaXR5PSIuOCIvPjxyZWN0IHg9IjQ2IiB5PSI0NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjUiIHJ4PSIxIi8+PC9nPjxnIGZpbGw9IiNlOGZmZWUiPjxyZWN0IHg9IjciIHk9IjM4IiB3aWR0aD0iMTAiIGhlaWdodD0iNSIgcng9IjEiLz48cmVjdCB4PSIyMCIgeT0iNTAiIHdpZHRoPSIxMCIgaGVpZ2h0PSI1IiByeD0iMSIvPjxyZWN0IHg9IjMzIiB5PSIxOCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjUiIHJ4PSIxIi8+PHJlY3QgeD0iNDYiIHk9IjU0IiB3aWR0aD0iMTAiIGhlaWdodD0iNSIgcng9IjEiLz48L2c+PC9zdmc+Cg==",
       "repository": "https://github.com/sebastien-akki/squadron-themes",
-      "version": "0.2.0",
-      "commit": "7ccba055160220f22176e267685cefc02a1be754",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/theme-matrix-0.2.0/theme-matrix-0.2.0.tar.gz",
-      "sha256": "e9acda9d3e03a5b9fe6adb1d3f9565217888fe1f8cca740f62182a0c6c581199",
+      "version": "0.3.0",
+      "commit": "34e167407f48dd1d906d37d2d702bba3b9dcc776",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/theme-matrix-0.3.0/theme-matrix-0.3.0.tar.gz",
+      "sha256": "6ee64f50ca85398ae98363205e61d0a68ea3f2897898fc032dda705e39dfa293",
       "squadron": ">=0.69.0",
       "permissions": {},
       "changelog": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-30",
+          "notes": {
+            "en": [
+              "The Digital rain button, the Enter the Matrix entry in the ⋯ menu and their panel are gone: green code now rains over Squadron itself, and the Digital rain over Squadron option chooses where."
+            ],
+            "fr": [
+              "Le bouton Pluie de code, l’entrée Entrer dans la Matrice du menu ⋯ et leur panneau sont retirés : le code vert tombe maintenant sur Squadron lui-même, et l’option Pluie de code sur Squadron choisit où."
+            ]
+          }
+        },
         {
           "version": "0.2.0",
           "date": "2026-11-30",
@@ -1661,6 +1673,52 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.3.0",
+          "commit": "34e167407f48dd1d906d37d2d702bba3b9dcc776",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/theme-matrix-0.3.0/theme-matrix-0.3.0.tar.gz",
+          "sha256": "6ee64f50ca85398ae98363205e61d0a68ea3f2897898fc032dda705e39dfa293",
+          "squadron": ">=0.69.0",
+          "permissions": {},
+          "changelog": [
+            {
+              "version": "0.3.0",
+              "date": "2026-11-30",
+              "notes": {
+                "en": [
+                  "The Digital rain button, the Enter the Matrix entry in the ⋯ menu and their panel are gone: green code now rains over Squadron itself, and the Digital rain over Squadron option chooses where."
+                ],
+                "fr": [
+                  "Le bouton Pluie de code, l’entrée Entrer dans la Matrice du menu ⋯ et leur panneau sont retirés : le code vert tombe maintenant sur Squadron lui-même, et l’option Pluie de code sur Squadron choisit où."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-11-30",
+              "notes": {
+                "en": [
+                  "Green code now rains over Squadron's header while the theme is picked. The theme's Digital rain over Squadron option spreads it faintly over the whole window or turns it off, and it stops when your system asks for less motion. Needs Squadron 0.69.0."
+                ],
+                "fr": [
+                  "Le code vert tombe maintenant sur le bandeau de Squadron quand le thème est choisi. L’option Pluie de code sur Squadron du thème l’étend, en discret, à toute la fenêtre, ou l’arrête, et elle s’arrête quand votre système demande moins d’animations. Demande Squadron 0.69.0."
+                ]
+              }
+            },
+            {
+              "version": "0.1.1",
+              "date": "2026-11-27",
+              "notes": {
+                "en": [
+                  "First version: phosphor green on black, and a Digital rain panel where green code falls."
+                ],
+                "fr": [
+                  "Première version : du vert phosphore sur fond noir, et un panneau Pluie de code où tombent des caractères verts."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "commit": "7ccba055160220f22176e267685cefc02a1be754",
@@ -1829,18 +1887,30 @@
         "fr": "Thème Noël 🎅"
       },
       "description": {
-        "en": "Christmas colors, snow falling over Squadron, and a Snow panel where flakes and little Santas fall. Pick it in Settings › Theme.",
-        "fr": "Les couleurs de Noël, de la neige qui tombe sur Squadron, et un panneau Neige où tombent des flocons et des petits pères Noël. Choisissez-le dans Réglages › Thème."
+        "en": "Christmas colors, with snow falling over Squadron and a little Santa now and then. Pick it in Settings › Theme.",
+        "fr": "Les couleurs de Noël, avec de la neige qui tombe sur Squadron et de temps en temps un petit père Noël. Choisissez-le dans Réglages › Thème."
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTE4IDI3QzIwIDEyIDMwIDUgNDYgOEw0NyAyN1oiIGZpbGw9IiNkNjM2M2IiLz48Y2lyY2xlIGN4PSI0NyIgY3k9IjgiIHI9IjUiIGZpbGw9IiNmZmZmZmYiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjM3IiByPSIxMiIgZmlsbD0iI2Y1YzZhNSIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iNDAiIHI9IjIuNSIgZmlsbD0iI2YyOWE4ZiIvPjxjaXJjbGUgY3g9IjQwIiBjeT0iNDAiIHI9IjIuNSIgZmlsbD0iI2YyOWE4ZiIvPjxjaXJjbGUgY3g9IjI3LjUiIGN5PSIzNSIgcj0iMS44IiBmaWxsPSIjMmIyYjJiIi8+PGNpcmNsZSBjeD0iMzYuNSIgY3k9IjM1IiByPSIxLjgiIGZpbGw9IiMyYjJiMmIiLz48cGF0aCBkPSJNMTggNDBRMjAgNjAgMzIgNjBRNDQgNjAgNDYgNDBRNDAgNDcgMzIgNDdRMjQgNDcgMTggNDBaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTMyIDQ0UTI3IDQwIDIyIDQ0UTI3IDQ3IDMyIDQ1UTM3IDQ3IDQyIDQ0UTM3IDQwIDMyIDQ0WiIgZmlsbD0iI2VjZThkZiIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iNDEiIHI9IjMiIGZpbGw9IiNlODc0NmUiLz48cmVjdCB4PSIxNCIgeT0iMjMiIHdpZHRoPSIzNiIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIvPjwvc3ZnPgo=",
       "repository": "https://github.com/sebastien-akki/squadron-themes",
-      "version": "0.2.0",
-      "commit": "7ccba055160220f22176e267685cefc02a1be754",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/theme-noel-0.2.0/theme-noel-0.2.0.tar.gz",
-      "sha256": "08355ededd1c86f0b75ab1bb1b147cc5d27210290dbd90d3d53b443ceaff9031",
+      "version": "0.3.0",
+      "commit": "34e167407f48dd1d906d37d2d702bba3b9dcc776",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/theme-noel-0.3.0/theme-noel-0.3.0.tar.gz",
+      "sha256": "73bae8ac8abeaa3a7c9608149f83584eb6cca09138c1d2053b90c2acd24cb309",
       "squadron": ">=0.69.0",
       "permissions": {},
       "changelog": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-30",
+          "notes": {
+            "en": [
+              "The Snow button, its entry in the ⋯ menu and its panel are gone: snow now falls over Squadron itself, and the Snow over Squadron option chooses where."
+            ],
+            "fr": [
+              "Le bouton Neige, son entrée du menu ⋯ et son panneau sont retirés : la neige tombe maintenant sur Squadron lui-même, et l’option Neige sur Squadron choisit où."
+            ]
+          }
+        },
         {
           "version": "0.2.0",
           "date": "2026-11-30",
@@ -1879,6 +1949,64 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.3.0",
+          "commit": "34e167407f48dd1d906d37d2d702bba3b9dcc776",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/theme-noel-0.3.0/theme-noel-0.3.0.tar.gz",
+          "sha256": "73bae8ac8abeaa3a7c9608149f83584eb6cca09138c1d2053b90c2acd24cb309",
+          "squadron": ">=0.69.0",
+          "permissions": {},
+          "changelog": [
+            {
+              "version": "0.3.0",
+              "date": "2026-11-30",
+              "notes": {
+                "en": [
+                  "The Snow button, its entry in the ⋯ menu and its panel are gone: snow now falls over Squadron itself, and the Snow over Squadron option chooses where."
+                ],
+                "fr": [
+                  "Le bouton Neige, son entrée du menu ⋯ et son panneau sont retirés : la neige tombe maintenant sur Squadron lui-même, et l’option Neige sur Squadron choisit où."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-11-30",
+              "notes": {
+                "en": [
+                  "Snow now falls over Squadron itself, with a little Santa now and then, while the theme is picked. The theme's Snow over Squadron option keeps it to the header or turns it off, and it stops when your system asks for less motion. Needs Squadron 0.69.0."
+                ],
+                "fr": [
+                  "La neige tombe maintenant sur Squadron lui-même, avec de temps en temps un petit père Noël, quand le thème est choisi. L’option Neige sur Squadron du thème la limite au bandeau ou l’arrête, et elle s’arrête quand votre système demande moins d’animations. Demande Squadron 0.69.0."
+                ]
+              }
+            },
+            {
+              "version": "0.1.1",
+              "date": "2026-11-27",
+              "notes": {
+                "en": [
+                  "The description now says to pick the theme in Settings › Theme: since Squadron 0.68.0, several themes can stay on and that setting picks the one that applies."
+                ],
+                "fr": [
+                  "La description indique maintenant de choisir le thème dans Réglages › Thème : depuis Squadron 0.68.0, plusieurs thèmes peuvent rester actifs et ce réglage choisit celui qui s’applique."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-27",
+              "notes": {
+                "en": [
+                  "First version: Christmas colors, and a Snow panel where flakes and little Santas fall."
+                ],
+                "fr": [
+                  "Première version : les couleurs de Noël, et un panneau Neige où tombent des flocons et des petits pères Noël."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "commit": "7ccba055160220f22176e267685cefc02a1be754",
