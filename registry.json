@@ -60,5 +60,8 @@
   },
   "mep": {
     "repository": "https://github.com/sebastien-akki/squadron-mep"
+  },
+  "saisie-temps": {
+    "repository": "https://github.com/sebastien-akki/squadron-saisie-temps"
   }
 }
