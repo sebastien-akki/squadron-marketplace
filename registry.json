@@ -58,6 +58,10 @@
     "repository": "https://github.com/sebastien-akki/squadron-themes",
     "path": "theme-matrix"
   },
+  "theme-paphoua": {
+    "repository": "https://github.com/sebastien-akki/squadron-themes",
+    "path": "theme-paphoua"
+  },
   "mep": {
     "repository": "https://github.com/sebastien-akki/squadron-mep"
   },
