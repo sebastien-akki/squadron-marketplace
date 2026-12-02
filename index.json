@@ -2531,6 +2531,63 @@
       ]
     },
     {
+      "id": "theme-paphoua",
+      "name": {
+        "en": "Paphoua theme 🍫",
+        "fr": "Thème Paphoua 🍫"
+      },
+      "description": {
+        "en": "White and dark chocolate, with chocolates rolling through Squadron’s header, a nod to Alain Ducasse’s. Pick it in Settings › Theme.",
+        "fr": "Du blanc et du chocolat noir, avec des chocolats qui défilent dans le bandeau de Squadron, en clin d’œil à ceux d’Alain Ducasse. Choisissez-le dans Réglages › Thème."
+      },
+      "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJkIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNmEzZDI5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMmIxNjBlIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmNGQ5ODMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNiNTgzMmMiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iI2Y0ZWVlNyIvPjxyZWN0IHg9IjE0IiB5PSIxNCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0idXJsKCNkKSIgdHJhbnNmb3JtPSJyb3RhdGUoLTggMzIgMzIpIi8+PHJlY3QgeD0iMTkiIHk9IjE5IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIHJ4PSI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTVhNDIiIHN0cm9rZS1vcGFjaXR5PSIwLjYiIHN0cm9rZS13aWR0aD0iMS41IiB0cmFuc2Zvcm09InJvdGF0ZSgtOCAzMiAzMikiLz48cGF0aCBkPSJNMzUgMTlsOSAxLjUtMyA2LTctMS41eiIgZmlsbD0idXJsKCNnKSIvPjwvc3ZnPgo=",
+      "repository": "https://github.com/sebastien-akki/squadron-themes",
+      "version": "0.1.0",
+      "commit": "c6774d1d83b914a51ecaa8451a0be689db3052fd",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/theme-paphoua-0.1.0/theme-paphoua-0.1.0.tar.gz",
+      "sha256": "6d2be1daa4236ed6199469e070824f2fd8340c92c56bbaba6c03baf220b9e4a7",
+      "squadron": ">=0.70.0",
+      "permissions": {},
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-02",
+          "notes": {
+            "en": [
+              "First version: a white theme with dark chocolate colors, and chocolates rolling through Squadron's header, behind its tabs and buttons. Needs Squadron 0.70.0."
+            ],
+            "fr": [
+              "Première version : un thème blanc aux couleurs du chocolat noir, avec des chocolats qui défilent dans le bandeau de Squadron, derrière ses onglets et ses boutons. Demande Squadron 0.70.0."
+            ]
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "commit": "c6774d1d83b914a51ecaa8451a0be689db3052fd",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/theme-paphoua-0.1.0/theme-paphoua-0.1.0.tar.gz",
+          "sha256": "6d2be1daa4236ed6199469e070824f2fd8340c92c56bbaba6c03baf220b9e4a7",
+          "squadron": ">=0.70.0",
+          "permissions": {},
+          "changelog": [
+            {
+              "version": "0.1.0",
+              "date": "2026-12-02",
+              "notes": {
+                "en": [
+                  "First version: a white theme with dark chocolate colors, and chocolates rolling through Squadron's header, behind its tabs and buttons. Needs Squadron 0.70.0."
+                ],
+                "fr": [
+                  "Première version : un thème blanc aux couleurs du chocolat noir, avec des chocolats qui défilent dans le bandeau de Squadron, derrière ses onglets et ses boutons. Demande Squadron 0.70.0."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "worktree",
       "name": {
         "en": "Worktrees",
