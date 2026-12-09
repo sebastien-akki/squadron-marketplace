@@ -667,17 +667,43 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjg3MTcxIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMyIgeT0iNCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjYiIHJ4PSIyIi8+PHJlY3QgeD0iMyIgeT0iMTQiIHdpZHRoPSIxOCIgaGVpZ2h0PSI2IiByeD0iMiIvPjxwYXRoIGQ9Ik03IDdoLjAxTTcgMTdoLjAxTTEyIDEwdjQiLz48L3N2Zz4K",
       "repository": "https://github.com/sebastien-akki/squadron-envs",
-      "version": "0.2.0",
-      "commit": "8ce0d3f4cc2c94aef7c055544ee3fe28363386ed",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/envs-0.2.0/envs-0.2.0.tar.gz",
-      "sha256": "676a9b8f614f6e7dfb5d7e480c91c3a2d091eb39767d9051fec6e4b53c0188ad",
-      "squadron": ">=0.59.0",
+      "version": "0.3.0",
+      "commit": "14179a8eb72616c80ce78d94f35e9bc52e7df809",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/envs-0.3.0/envs-0.3.0.tar.gz",
+      "sha256": "942144201cf1803749885a3dbf2763536a85b9c03154e9e42998974c853bbf26",
+      "squadron": ">=0.73.0",
       "permissions": {
         "exec": [
           "git"
         ]
       },
       "changelog": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-09",
+          "notes": {
+            "en": [
+              "A new panel: a summary line, the environments in a table, then the features to deliver and those waiting for a release in one table you sort, filter and drive with the keyboard (`?` shows the shortcuts).",
+              "What waits for you, staging to validate and main not merged back, stands out at the top with its action.",
+              "The URL of an environment opens in your browser; you add or change it with its own button.",
+              "Delivering shows its result under the row you started it from.",
+              "A feature withdrawn from staging by a revert is listed to deliver again, even without a new commit.",
+              "Validating staging checks that it still runs the commit shown, so you never validate one you did not test.",
+              "The delivery instructions given to the agent are now in English.",
+              "Needs Squadron 0.73.0 or later."
+            ],
+            "fr": [
+              "Un nouveau panneau : une ligne de synthèse, les environnements dans une table, puis les features à livrer et celles qui attendent la MEP dans une seule table que vous triez, filtrez et pilotez au clavier (`?` affiche les raccourcis).",
+              "Ce qui vous attend, la recette à valider et main pas remergée, ressort en haut avec son action.",
+              "L’URL d’un environnement s’ouvre dans votre navigateur ; vous l’ajoutez ou la modifiez avec son propre bouton.",
+              "Livrer affiche son résultat sous la ligne d’où vous l’avez lancé.",
+              "Une feature retirée de la recette par un revert réapparaît à livrer, même sans nouveau commit.",
+              "Valider la recette vérifie qu’elle fait toujours tourner le commit affiché : vous ne validez jamais un commit que vous n’avez pas testé.",
+              "Les instructions de livraison données à l’agent sont désormais en anglais.",
+              "Demande Squadron 0.73.0 ou plus récent."
+            ]
+          }
+        },
         {
           "version": "0.2.0",
           "date": "2026-11-30",
@@ -714,6 +740,80 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.3.0",
+          "commit": "14179a8eb72616c80ce78d94f35e9bc52e7df809",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/envs-0.3.0/envs-0.3.0.tar.gz",
+          "sha256": "942144201cf1803749885a3dbf2763536a85b9c03154e9e42998974c853bbf26",
+          "squadron": ">=0.73.0",
+          "permissions": {
+            "exec": [
+              "git"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.3.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "A new panel: a summary line, the environments in a table, then the features to deliver and those waiting for a release in one table you sort, filter and drive with the keyboard (`?` shows the shortcuts).",
+                  "What waits for you, staging to validate and main not merged back, stands out at the top with its action.",
+                  "The URL of an environment opens in your browser; you add or change it with its own button.",
+                  "Delivering shows its result under the row you started it from.",
+                  "A feature withdrawn from staging by a revert is listed to deliver again, even without a new commit.",
+                  "Validating staging checks that it still runs the commit shown, so you never validate one you did not test.",
+                  "The delivery instructions given to the agent are now in English.",
+                  "Needs Squadron 0.73.0 or later."
+                ],
+                "fr": [
+                  "Un nouveau panneau : une ligne de synthèse, les environnements dans une table, puis les features à livrer et celles qui attendent la MEP dans une seule table que vous triez, filtrez et pilotez au clavier (`?` affiche les raccourcis).",
+                  "Ce qui vous attend, la recette à valider et main pas remergée, ressort en haut avec son action.",
+                  "L’URL d’un environnement s’ouvre dans votre navigateur ; vous l’ajoutez ou la modifiez avec son propre bouton.",
+                  "Livrer affiche son résultat sous la ligne d’où vous l’avez lancé.",
+                  "Une feature retirée de la recette par un revert réapparaît à livrer, même sans nouveau commit.",
+                  "Valider la recette vérifie qu’elle fait toujours tourner le commit affiché : vous ne validez jamais un commit que vous n’avez pas testé.",
+                  "Les instructions de livraison données à l’agent sont désormais en anglais.",
+                  "Demande Squadron 0.73.0 ou plus récent."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-11-30",
+              "notes": {
+                "en": [
+                  "Follows the merge-based git flow: deliveries to staging go through a pull request you merge (one ppr branch per feature, or develop where staging is fed by develop), never a direct merge or push.",
+                  "Staging lists the features to deliver and marks those withdrawn by a revert; production lists the features in staging waiting for a release, and the last release tag.",
+                  "A warning when main is not merged back into staging after a release.",
+                  "Production releases go through the Production release extension: the Makefile's merge-prod and merge-preprod targets are no longer used."
+                ],
+                "fr": [
+                  "Suit le flux git par merges : une livraison en recette passe par une PR que vous mergez (une branche ppr par feature, ou develop là où la recette est alimentée par develop), jamais par un merge ou un push direct.",
+                  "La recette liste les features à livrer et signale celles retirées par un revert ; la production liste les features en recette qui attendent la MEP, et le dernier tag de release.",
+                  "Une alerte quand main n’est pas remergée dans la recette après une MEP.",
+                  "La mise en production passe par l’extension MEP : les cibles merge-prod et merge-preprod du Makefile ne servent plus."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "First version: the deployment branches of bitbucket-pipelines.yml, with what each runs and what waits to go out.",
+                  "Shows the commits that would reach production without going through staging, and remembers the staging validation.",
+                  "Deliver opens an agent that shows the commits, waits for your go, runs the Makefile's merge target and follows the pipeline; agents read `envs_status` first."
+                ],
+                "fr": [
+                  "Première version : les branches de déploiement de bitbucket-pipelines.yml, avec ce que chacune fait tourner et ce qui attend de partir.",
+                  "Montre les commits qui iraient en production sans passer par la staging, et retient la validation de la staging.",
+                  "Livrer ouvre un agent qui montre les commits, attend votre feu vert, lance la cible de fusion du Makefile et suit la pipeline ; les agents lisent `envs_status` d’abord."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "commit": "8ce0d3f4cc2c94aef7c055544ee3fe28363386ed",
