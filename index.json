@@ -13,11 +13,11 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN0NDNDdDIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNCIvPjxwYXRoIGQ9Ik03LjUgMTIuNWwzIDMgNi03Ii8+PC9zdmc+Cg==",
       "repository": "https://github.com/sebastien-akki/squadron-checks",
-      "version": "0.2.0",
-      "commit": "c031365f54d7e1de5bfc32dde86fad89fb789e38",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/checks-0.2.0/checks-0.2.0.tar.gz",
-      "sha256": "cfa9e641c9894cd5f80f91dd0d6cb8f40fa489cd739a58643ea342c9aa1f2023",
-      "squadron": ">=0.70.0",
+      "version": "0.2.1",
+      "commit": "87003833ed0a2d31fcc03b3c3e6daa3c744ad532",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/checks-0.2.1/checks-0.2.1.tar.gz",
+      "sha256": "8d990f7990b3190e89847c7ee200464eac4e02232cb931b02ce832ac72e5b320",
+      "squadron": ">=0.86.0",
       "permissions": {
         "exec": [
           "git",
@@ -26,6 +26,20 @@
         ]
       },
       "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-09",
+          "notes": {
+            "en": [
+              "The panel and the chip on the agent's row follow the language chosen in Squadron's preferences, even before the panel is first opened.",
+              "Needs Squadron 0.86.0 or later."
+            ],
+            "fr": [
+              "Le panneau et la pastille sur la ligne de l’agent suivent la langue choisie dans les préférences de Squadron, même avant la première ouverture du panneau.",
+              "Nécessite Squadron 0.86.0 ou plus récent."
+            ]
+          }
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-07",
@@ -68,6 +82,76 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.2.1",
+          "commit": "87003833ed0a2d31fcc03b3c3e6daa3c744ad532",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/checks-0.2.1/checks-0.2.1.tar.gz",
+          "sha256": "8d990f7990b3190e89847c7ee200464eac4e02232cb931b02ce832ac72e5b320",
+          "squadron": ">=0.86.0",
+          "permissions": {
+            "exec": [
+              "git",
+              "docker",
+              "id"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.2.1",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The panel and the chip on the agent's row follow the language chosen in Squadron's preferences, even before the panel is first opened.",
+                  "Needs Squadron 0.86.0 or later."
+                ],
+                "fr": [
+                  "Le panneau et la pastille sur la ligne de l’agent suivent la langue choisie dans les préférences de Squadron, même avant la première ouverture du panneau.",
+                  "Nécessite Squadron 0.86.0 ou plus récent."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-12-07",
+              "notes": {
+                "en": [
+                  "The panel opens on the verdict, with Run again and Ask the agent to fix, then two tabs: Problems and Checks.",
+                  "A tag per check filters its problems, and a search narrows them by file or message. With a filter on, Ask the agent to fix sends only the problems shown.",
+                  "Each `file:line` opens the file at that line in Squadron's editor.",
+                  "The Checks tab shows the Docker image each check ran in, where the PHP version comes from, and turns the checks at the end of each turn on or off.",
+                  "A check that could not run shows in red with what it said, and old results are dimmed while a new check runs.",
+                  "The panel and the chip on the agent's row follow your language, English by default; the message that asks the agent to fix is always in English.",
+                  "Needs Squadron 0.70.0 or later."
+                ],
+                "fr": [
+                  "Le panneau s’ouvre sur le verdict, avec Relancer et Demander à l’agent de corriger, puis deux onglets : Problèmes et Contrôles.",
+                  "Une étiquette par contrôle filtre ses problèmes, et une recherche les restreint par fichier ou message. Avec un filtre actif, Demander à l’agent de corriger n’envoie que les problèmes affichés.",
+                  "Chaque `fichier:ligne` ouvre le fichier à cette ligne dans l’éditeur de Squadron.",
+                  "L’onglet Contrôles montre l’image Docker de chaque contrôle, d’où vient la version de PHP, et active ou coupe les contrôles à la fin de chaque tour.",
+                  "Un contrôle qui n’a pas pu tourner s’affiche en rouge avec ce qu’il a dit, et les anciens résultats sont estompés pendant un nouveau contrôle.",
+                  "Le panneau et la pastille sur la ligne de l’agent suivent votre langue, l’anglais par défaut ; le message qui demande à l’agent de corriger est toujours en anglais.",
+                  "Nécessite Squadron 0.70.0 ou plus récent."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "First version: at the end of each agent turn, php -l, PHPStan, PHP-CS-Fixer, YAML and Twig lint, composer validate and ESLint on the files the agent changed, each with the project's own config, in Docker.",
+                  "A green or red chip on the agent's row, the details in the Checks panel, and Ask the agent to fix.",
+                  "Agents can run the checks themselves with `checks_run`."
+                ],
+                "fr": [
+                  "Première version : à la fin de chaque tour d’agent, php -l, PHPStan, PHP-CS-Fixer, lint YAML et Twig, composer validate et ESLint sur les fichiers que l’agent a modifiés, chacun avec la configuration du projet, dans Docker.",
+                  "Une pastille verte ou rouge sur la ligne de l’agent, le détail dans le panneau Contrôles, et Demander à l’agent de corriger.",
+                  "Les agents peuvent lancer les contrôles eux-mêmes avec `checks_run`."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "commit": "c031365f54d7e1de5bfc32dde86fad89fb789e38",
@@ -667,10 +751,10 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjg3MTcxIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMyIgeT0iNCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjYiIHJ4PSIyIi8+PHJlY3QgeD0iMyIgeT0iMTQiIHdpZHRoPSIxOCIgaGVpZ2h0PSI2IiByeD0iMiIvPjxwYXRoIGQ9Ik03IDdoLjAxTTcgMTdoLjAxTTEyIDEwdjQiLz48L3N2Zz4K",
       "repository": "https://github.com/sebastien-akki/squadron-envs",
-      "version": "0.3.0",
-      "commit": "14179a8eb72616c80ce78d94f35e9bc52e7df809",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/envs-0.3.0/envs-0.3.0.tar.gz",
-      "sha256": "942144201cf1803749885a3dbf2763536a85b9c03154e9e42998974c853bbf26",
+      "version": "0.3.1",
+      "commit": "0f86c0b69566899c6a0b2da22d58e8159fb5a51f",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/envs-0.3.1/envs-0.3.1.tar.gz",
+      "sha256": "7b90f7a473ba0482d14d7dc134b1f7444a10fe8384da6f47a8ebb6a40ca8f280",
       "squadron": ">=0.73.0",
       "permissions": {
         "exec": [
@@ -678,6 +762,18 @@
         ]
       },
       "changelog": [
+        {
+          "version": "0.3.1",
+          "date": "2026-12-09",
+          "notes": {
+            "en": [
+              "The panel follows the language of Squadron, and changes with it, from Squadron 0.86; before, it follows your system's."
+            ],
+            "fr": [
+              "Le panneau suit la langue de Squadron, et en change avec elle, à partir de Squadron 0.86 ; avant, il suit celle de votre système."
+            ]
+          }
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-09",
@@ -740,6 +836,92 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.3.1",
+          "commit": "0f86c0b69566899c6a0b2da22d58e8159fb5a51f",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/envs-0.3.1/envs-0.3.1.tar.gz",
+          "sha256": "7b90f7a473ba0482d14d7dc134b1f7444a10fe8384da6f47a8ebb6a40ca8f280",
+          "squadron": ">=0.73.0",
+          "permissions": {
+            "exec": [
+              "git"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.3.1",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The panel follows the language of Squadron, and changes with it, from Squadron 0.86; before, it follows your system's."
+                ],
+                "fr": [
+                  "Le panneau suit la langue de Squadron, et en change avec elle, à partir de Squadron 0.86 ; avant, il suit celle de votre système."
+                ]
+              }
+            },
+            {
+              "version": "0.3.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "A new panel: a summary line, the environments in a table, then the features to deliver and those waiting for a release in one table you sort, filter and drive with the keyboard (`?` shows the shortcuts).",
+                  "What waits for you, staging to validate and main not merged back, stands out at the top with its action.",
+                  "The URL of an environment opens in your browser; you add or change it with its own button.",
+                  "Delivering shows its result under the row you started it from.",
+                  "A feature withdrawn from staging by a revert is listed to deliver again, even without a new commit.",
+                  "Validating staging checks that it still runs the commit shown, so you never validate one you did not test.",
+                  "The delivery instructions given to the agent are now in English.",
+                  "Needs Squadron 0.73.0 or later."
+                ],
+                "fr": [
+                  "Un nouveau panneau : une ligne de synthèse, les environnements dans une table, puis les features à livrer et celles qui attendent la MEP dans une seule table que vous triez, filtrez et pilotez au clavier (`?` affiche les raccourcis).",
+                  "Ce qui vous attend, la recette à valider et main pas remergée, ressort en haut avec son action.",
+                  "L’URL d’un environnement s’ouvre dans votre navigateur ; vous l’ajoutez ou la modifiez avec son propre bouton.",
+                  "Livrer affiche son résultat sous la ligne d’où vous l’avez lancé.",
+                  "Une feature retirée de la recette par un revert réapparaît à livrer, même sans nouveau commit.",
+                  "Valider la recette vérifie qu’elle fait toujours tourner le commit affiché : vous ne validez jamais un commit que vous n’avez pas testé.",
+                  "Les instructions de livraison données à l’agent sont désormais en anglais.",
+                  "Demande Squadron 0.73.0 ou plus récent."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-11-30",
+              "notes": {
+                "en": [
+                  "Follows the merge-based git flow: deliveries to staging go through a pull request you merge (one ppr branch per feature, or develop where staging is fed by develop), never a direct merge or push.",
+                  "Staging lists the features to deliver and marks those withdrawn by a revert; production lists the features in staging waiting for a release, and the last release tag.",
+                  "A warning when main is not merged back into staging after a release.",
+                  "Production releases go through the Production release extension: the Makefile's merge-prod and merge-preprod targets are no longer used."
+                ],
+                "fr": [
+                  "Suit le flux git par merges : une livraison en recette passe par une PR que vous mergez (une branche ppr par feature, ou develop là où la recette est alimentée par develop), jamais par un merge ou un push direct.",
+                  "La recette liste les features à livrer et signale celles retirées par un revert ; la production liste les features en recette qui attendent la MEP, et le dernier tag de release.",
+                  "Une alerte quand main n’est pas remergée dans la recette après une MEP.",
+                  "La mise en production passe par l’extension MEP : les cibles merge-prod et merge-preprod du Makefile ne servent plus."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "First version: the deployment branches of bitbucket-pipelines.yml, with what each runs and what waits to go out.",
+                  "Shows the commits that would reach production without going through staging, and remembers the staging validation.",
+                  "Deliver opens an agent that shows the commits, waits for your go, runs the Makefile's merge target and follows the pipeline; agents read `envs_status` first."
+                ],
+                "fr": [
+                  "Première version : les branches de déploiement de bitbucket-pipelines.yml, avec ce que chacune fait tourner et ce qui attend de partir.",
+                  "Montre les commits qui iraient en production sans passer par la staging, et retient la validation de la staging.",
+                  "Livrer ouvre un agent qui montre les commits, attend votre feu vert, lance la cible de fusion du Makefile et suit la pipeline ; les agents lisent `envs_status` d’abord."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.3.0",
           "commit": "14179a8eb72616c80ce78d94f35e9bc52e7df809",
@@ -1284,13 +1466,37 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iI0U4QTMzRCIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xMCA3aDlsNSA1djEyYTEgMSAwIDAgMS0xIDFIMTBhMSAxIDAgMCAxLTEtMVY4YTEgMSAwIDAgMSAxLTFaIi8+PHBhdGggZmlsbD0iI0U4QTMzRCIgZD0iTTE5IDd2NGExIDEgMCAwIDAgMSAxaDR6TTEyIDE1aDh2MS42aC04em0wIDMuNWg4djEuNmgtOHptMCAzLjVoNXYxLjZoLTV6Ii8+PC9zdmc+Cg==",
       "repository": "https://github.com/sebastien-akki/squadron-notes",
-      "version": "0.2.0",
-      "commit": "ec2f750a17503dad20b4fd917275ad2be4cee6f2",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/notes-0.2.0/notes-0.2.0.tar.gz",
-      "sha256": "84cd8026ece5d99dd1d7c0cd9d6652e82533578415451407c23cc407c4dc0f96",
-      "squadron": ">=0.56.0",
+      "version": "0.3.0",
+      "commit": "f06257881e01275b641303c032c8fe28ab5ee8df",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/notes-0.3.0/notes-0.3.0.tar.gz",
+      "sha256": "9b1d81e0cc22ddea9828d164f0f16e5d45c19e53614c7eb2e44fff83a16fe2ff",
+      "squadron": ">=0.73.0",
       "permissions": {},
       "changelog": [
+        {
+          "version": "0.3.0",
+          "date": "2026-12-09",
+          "notes": {
+            "en": [
+              "Open items, at the top of the list: the unticked checklist lines of every note, ticked in place, with Undo.",
+              "Pin or unpin a note right from the list, and see how far each checklist has gone.",
+              "Read and Edit are tabs, and the main button says what it puts in your message: the selection or the note.",
+              "Deleting a note asks in the note, names it, and lets you cancel.",
+              "Retry a save that failed.",
+              "Links in a note open in your browser when you read it.",
+              "The keyboard focus shows everywhere, and the panel follows Squadron's look."
+            ],
+            "fr": [
+              "« À faire » en tête de liste : les cases non cochées de toutes vos notes, à cocher sur place, avec Annuler.",
+              "Épinglez ou désépinglez une note depuis la liste, et voyez où en est chaque liste de cases.",
+              "Lire et Modifier sont des onglets, et le bouton principal dit ce qu’il met dans votre message : la sélection ou la note.",
+              "Supprimer une note se confirme dans la note, qui est nommée, et peut s’annuler.",
+              "Réessayez un enregistrement qui a échoué.",
+              "Les liens d’une note s’ouvrent dans votre navigateur quand vous la lisez.",
+              "Le focus clavier se voit partout, et le panneau suit l’apparence de Squadron."
+            ]
+          }
+        },
         {
           "version": "0.2.0",
           "date": "2026-11-24",
@@ -1303,7 +1509,7 @@
             ],
             "fr": [
               "Épinglez une note pour la garder en tête de liste.",
-              "Lisez une note avec son Markdown mis en forme : titres, listes, gras et code, et des cases à cocher d’un clic.",
+              "Lisez une note avec son Markdown mis en forme : titres, listes, gras et code, et des cases à cocher d’un clic.",
               "Mettre dans mon message n’envoie que le texte sélectionné quand il y en a.",
               "Échap revient à la liste."
             ]
@@ -1327,6 +1533,74 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.3.0",
+          "commit": "f06257881e01275b641303c032c8fe28ab5ee8df",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/notes-0.3.0/notes-0.3.0.tar.gz",
+          "sha256": "9b1d81e0cc22ddea9828d164f0f16e5d45c19e53614c7eb2e44fff83a16fe2ff",
+          "squadron": ">=0.73.0",
+          "permissions": {},
+          "changelog": [
+            {
+              "version": "0.3.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "Open items, at the top of the list: the unticked checklist lines of every note, ticked in place, with Undo.",
+                  "Pin or unpin a note right from the list, and see how far each checklist has gone.",
+                  "Read and Edit are tabs, and the main button says what it puts in your message: the selection or the note.",
+                  "Deleting a note asks in the note, names it, and lets you cancel.",
+                  "Retry a save that failed.",
+                  "Links in a note open in your browser when you read it.",
+                  "The keyboard focus shows everywhere, and the panel follows Squadron's look."
+                ],
+                "fr": [
+                  "« À faire » en tête de liste : les cases non cochées de toutes vos notes, à cocher sur place, avec Annuler.",
+                  "Épinglez ou désépinglez une note depuis la liste, et voyez où en est chaque liste de cases.",
+                  "Lire et Modifier sont des onglets, et le bouton principal dit ce qu’il met dans votre message : la sélection ou la note.",
+                  "Supprimer une note se confirme dans la note, qui est nommée, et peut s’annuler.",
+                  "Réessayez un enregistrement qui a échoué.",
+                  "Les liens d’une note s’ouvrent dans votre navigateur quand vous la lisez.",
+                  "Le focus clavier se voit partout, et le panneau suit l’apparence de Squadron."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "Pin a note to keep it at the top of the list.",
+                  "Read a note with its Markdown shown: headings, lists, bold and code, and checklists you tick with one click.",
+                  "Put in my message sends only the selected text when there is a selection.",
+                  "Escape goes back to the list."
+                ],
+                "fr": [
+                  "Épinglez une note pour la garder en tête de liste.",
+                  "Lisez une note avec son Markdown mis en forme : titres, listes, gras et code, et des cases à cocher d’un clic.",
+                  "Mettre dans mon message n’envoie que le texte sélectionné quand il y en a.",
+                  "Échap revient à la liste."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-20",
+              "notes": {
+                "en": [
+                  "First version: private notes for each project in a panel next to your agents, saved as you type.",
+                  "Put a note in your message in one click.",
+                  "Agents can list, read and add to the notes of their project with `notes_list`, `notes_read` and `notes_append`."
+                ],
+                "fr": [
+                  "Première version : des notes privées pour chaque projet, dans un panneau à côté de vos agents, enregistrées pendant la frappe.",
+                  "Mettre une note dans votre message en un clic.",
+                  "Les agents peuvent lister, lire et compléter les notes de leur projet avec `notes_list`, `notes_read` et `notes_append`."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "commit": "ec2f750a17503dad20b4fd917275ad2be4cee6f2",
