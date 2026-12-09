@@ -1088,11 +1088,11 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkI5MjNDIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMyIgeT0iNSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE0IiByeD0iMyIvPjxwYXRoIGQ9Ik0zLjUgN2w4LjUgNiA4LjUtNiIvPjwvc3ZnPgo=",
       "repository": "https://github.com/sebastien-akki/squadron-mails",
-      "version": "0.2.0",
-      "commit": "1215dc3657c55809ec746e8f8c183986f8c7b0af",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/mails-0.2.0/mails-0.2.0.tar.gz",
-      "sha256": "c99b484135977e77d117fc305bbe363e41bad5bdef693a72d8b6e0237d0866e4",
-      "squadron": ">=0.81.0",
+      "version": "0.2.1",
+      "commit": "96d2a4e12adf09b2e286fc23d530bdf7651a24f5",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/mails-0.2.1/mails-0.2.1.tar.gz",
+      "sha256": "d91d9549e1767041dd266c0fd206217bb203387522881fdeb24a642cd4890b4b",
+      "squadron": ">=0.86.0",
       "permissions": {
         "exec": [
           "curl",
@@ -1103,6 +1103,20 @@
         ]
       },
       "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-09",
+          "notes": {
+            "en": [
+              "The extension's messages come in Squadron's language from the first one, as Squadron gives it, and follow it when you change it.",
+              "Needs Squadron 0.86.0."
+            ],
+            "fr": [
+              "Les messages de l’extension arrivent dans la langue de Squadron dès le premier, telle que Squadron la donne, et la suivent quand vous la changez.",
+              "Demande Squadron 0.86.0."
+            ]
+          }
+        },
         {
           "version": "0.2.0",
           "date": "2026-12-09",
@@ -1153,6 +1167,86 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.2.1",
+          "commit": "96d2a4e12adf09b2e286fc23d530bdf7651a24f5",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/mails-0.2.1/mails-0.2.1.tar.gz",
+          "sha256": "d91d9549e1767041dd266c0fd206217bb203387522881fdeb24a642cd4890b4b",
+          "squadron": ">=0.86.0",
+          "permissions": {
+            "exec": [
+              "curl",
+              "lando"
+            ],
+            "projects": [
+              "read"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.2.1",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The extension's messages come in Squadron's language from the first one, as Squadron gives it, and follow it when you change it.",
+                  "Needs Squadron 0.86.0."
+                ],
+                "fr": [
+                  "Les messages de l’extension arrivent dans la langue de Squadron dès le premier, telle que Squadron la donne, et la suivent quand vous la changez.",
+                  "Demande Squadron 0.86.0."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "Several mailers per project, one tab each in the panel: the project's Lando Mailpit or MailHog as Local, then those you add for a staging server or production.",
+                  "Mailpit, MailHog, MailCatcher, smtp4dev and Mailtrap.",
+                  "Extensions › Mails, in the header, holds the mailers of every project and the projects each one shows in. A panel's + and Edit open it. It replaces the Mailpit address setting.",
+                  "Passwords and Mailtrap tokens stay in the system keyring; Squadron sends them to their host only.",
+                  "Production mailers are read-only and closed to agents by default, with a PROD tag in the panel.",
+                  "New panel: the newest mail open with its links first, the other mails grouped by day above it, search chips, a status bar, Watch every 5 seconds and the keyboard.",
+                  "Links in a mail open in your browser.",
+                  "Delete all says how many mails go, the whole mailbox's, also during a search.",
+                  "When a mailer does not answer, the last list stays dimmed and a guide says what to check.",
+                  "`mails_list` and `mails_read` take a `mailer`.",
+                  "The panel and its messages follow Squadron's language, also when you change it (from Squadron 0.86).",
+                  "Needs Squadron 0.81.0."
+                ],
+                "fr": [
+                  "Plusieurs mailers par projet, un onglet chacun dans le panneau : le Mailpit ou le MailHog Lando du projet en Local, puis ceux que vous ajoutez pour une préprod ou la production.",
+                  "Mailpit, MailHog, MailCatcher, smtp4dev et Mailtrap.",
+                  "Extensions › Mails, dans l’en-tête, réunit les mailers de tous les projets et les projets où chacun s’affiche. Le + et Modifier d’un panneau l’ouvrent. Il remplace le réglage de l’adresse de Mailpit.",
+                  "Les mots de passe et les jetons Mailtrap restent dans le trousseau du système ; Squadron ne les envoie qu’à leur hôte.",
+                  "Les mailers de production sont en lecture seule et fermés aux agents par défaut, avec une étiquette PROD dans le panneau.",
+                  "Nouveau panneau : le dernier mail ouvert avec ses liens d’abord, les autres mails groupés par jour au-dessus, des puces de recherche, une barre d’état, la surveillance toutes les 5 secondes et le clavier.",
+                  "Les liens d’un mail s’ouvrent dans votre navigateur.",
+                  "Tout effacer dit combien de mails partent, ceux de toute la boîte, même pendant une recherche.",
+                  "Quand un mailer ne répond pas, la dernière liste reste grisée et un guide dit quoi vérifier.",
+                  "`mails_list` et `mails_read` prennent un `mailer`.",
+                  "Le panneau et ses messages suivent la langue de Squadron, même quand vous la changez (à partir de Squadron 0.86).",
+                  "Demande Squadron 0.81.0."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "First version: the mails caught by the project's Mailpit in a panel, with search, text, links and HTML.",
+                  "Agents can find and read them with `mails_list` and `mails_read`."
+                ],
+                "fr": [
+                  "Première version : les mails attrapés par le Mailpit du projet dans un panneau, avec recherche, texte, liens et HTML.",
+                  "Les agents peuvent les retrouver et les lire avec `mails_list` et `mails_read`."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "commit": "1215dc3657c55809ec746e8f8c183986f8c7b0af",
@@ -1262,13 +1356,25 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzREMzk5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iNiIgY3k9IjYiIHI9IjIiLz48Y2lyY2xlIGN4PSI2IiBjeT0iMTgiIHI9IjIiLz48Y2lyY2xlIGN4PSIxOCIgY3k9IjEyIiByPSIyIi8+PHBhdGggZD0iTTYgOHY4TTggNmgzYTUgNSAwIDAgMSA1IDVNOCAxOGgzYTUgNSAwIDAgMCA1LTUiLz48L3N2Zz4K",
       "repository": "https://github.com/sebastien-akki/squadron-mep",
-      "version": "0.4.0",
-      "commit": "62c193b10c8707db72ea6d28a8ae88d624f48be2",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/mep-0.4.0/mep-0.4.0.tar.gz",
-      "sha256": "c66bdb2bf43212e0af9bc17fd2e4fd6bdd76b5cf8029672971982638f86f302a",
+      "version": "0.4.1",
+      "commit": "ecc05621e57cc41629aa04d6efa2f3addd4e7e4e",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/mep-0.4.1/mep-0.4.1.tar.gz",
+      "sha256": "125cf5719a69d0c2e3c8de69cc377b2f7cda74d4cfc3737cef69d04d76cabe0d",
       "squadron": ">=0.73.0",
       "permissions": {},
       "changelog": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-09",
+          "notes": {
+            "en": [
+              "The Production release panel follows the language you chose in Squadron (Settings › Preferences), from Squadron 0.86. Before, it keeps your system's language."
+            ],
+            "fr": [
+              "Le panneau MEP suit la langue choisie dans Squadron (Réglages › Préférences), depuis Squadron 0.86. Avant, il garde la langue de votre système."
+            ]
+          }
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-09",
@@ -1343,6 +1449,100 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.4.1",
+          "commit": "ecc05621e57cc41629aa04d6efa2f3addd4e7e4e",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/mep-0.4.1/mep-0.4.1.tar.gz",
+          "sha256": "125cf5719a69d0c2e3c8de69cc377b2f7cda74d4cfc3737cef69d04d76cabe0d",
+          "squadron": ">=0.73.0",
+          "permissions": {},
+          "changelog": [
+            {
+              "version": "0.4.1",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The Production release panel follows the language you chose in Squadron (Settings › Preferences), from Squadron 0.86. Before, it keeps your system's language."
+                ],
+                "fr": [
+                  "Le panneau MEP suit la langue choisie dans Squadron (Réglages › Préférences), depuis Squadron 0.86. Avant, il garde la langue de votre système."
+                ]
+              }
+            },
+            {
+              "version": "0.4.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The Production release panel is redone on one sheet: the fields on the left, the deployment specifics on the right, and Prepare the release always in view at the bottom (Ctrl ↵).",
+                  "The tickets of the release are listed in the panel, with their title and a link to Jira. Add a ticket outside the query by its key, or remove one you added: the agent gets them with the others.",
+                  "When several people match the product owner, one button per person picks the right one.",
+                  "A table shows what the agent will do with this setup, updated as you type, and the save state shows next to the button (Ctrl S saves, Esc undoes a field).",
+                  "Add your Jira or Bitbucket account from the panel: the button opens its form in Settings.",
+                  "The panel and its messages follow your language; what the agent receives is in English.",
+                  "Needs Squadron 0.73.0 or later."
+                ],
+                "fr": [
+                  "Le panneau MEP est refait sur une seule feuille : les champs à gauche, les spécificités de déploiement à droite, et Préparer la MEP toujours visible en bas (Ctrl ↵).",
+                  "Les tickets de la MEP sont listés dans le panneau, avec leur titre et un lien vers Jira. Ajoutez un ticket hors de la requête par sa clé, ou retirez un ticket ajouté : l’agent les reçoit avec les autres.",
+                  "Quand plusieurs personnes correspondent au PO, un bouton par personne permet de choisir la bonne.",
+                  "Un tableau montre ce que l’agent fera avec ces réglages, mis à jour à la frappe, et l’état d’enregistrement s’affiche à côté du bouton (Ctrl S enregistre, Échap annule un champ).",
+                  "Ajoutez votre compte Jira ou Bitbucket depuis le panneau : le bouton ouvre son formulaire dans les Réglages.",
+                  "Le panneau et ses messages suivent votre langue ; ce que reçoit l’agent est en anglais.",
+                  "Demande Squadron 0.73.0 ou plus récent."
+                ]
+              }
+            },
+            {
+              "version": "0.3.0",
+              "date": "2026-12-03",
+              "notes": {
+                "en": [
+                  "Deployment specifics: a free text per project in the Production release panel, for what its release needs beyond the procedure, such as a manual step after the pipeline or checks before Jira.",
+                  "The agent gets it with the procedure and follows it first where it adds to it: when it sets conditions after the pipeline succeeded, the Jira update, the tag and the cleanup wait for them. Left empty, nothing changes."
+                ],
+                "fr": [
+                  "Spécificités de déploiement : un texte libre par projet dans le panneau MEP, pour ce que sa mise en production demande en plus de la procédure, comme une étape manuelle après le pipeline ou des vérifications avant Jira.",
+                  "L’agent le reçoit avec la procédure et le suit en priorité là où il la complète : s’il pose des conditions après la réussite du pipeline, la mise à jour Jira, le tag et le nettoyage les attendent. Laissé vide, rien ne change."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-11-30",
+              "notes": {
+                "en": [
+                  "After your merge, the agent follows the Bitbucket deployment pipeline: it gives you its link, shows the run on its row in Squadron, and tells you when the running step changes.",
+                  "Jira is updated, and main tagged and cleaned, only once the deployment has succeeded. If it fails, the agent shows you the failed step and waits for you.",
+                  "A Bitbucket account (server api.bitbucket.org, read-only API token) joins the Jira sites in Settings › Extensions › Production release."
+                ],
+                "fr": [
+                  "Après votre merge, l’agent suit le pipeline de déploiement Bitbucket : il vous en donne le lien, montre son avancée sur sa ligne dans Squadron et vous prévient quand l’étape en cours change.",
+                  "Jira n’est mis à jour, et main taguée et nettoyée, qu’une fois le déploiement réussi. S’il échoue, l’agent vous montre l’étape en échec et attend votre décision.",
+                  "Un compte Bitbucket (serveur api.bitbucket.org, jeton d’API en lecture seule) s’ajoute aux sites Jira dans Réglages › Extensions › MEP."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-27",
+              "notes": {
+                "en": [
+                  "First version: for each project, its Jira key and the status that means ready for production.",
+                  "Prepare the release opens an agent that lists your tickets in that status, checks their features went through staging, and waits for your go.",
+                  "The agent creates the release from main, merges the features, opens the pull request to main, then after your merge tags, cleans up and merges main into staging.",
+                  "After the merge, the agent comments on the delivered Jira tickets, moves them to the project's status after a release and assigns them to its PO, with a Jira account of the extension."
+                ],
+                "fr": [
+                  "Première version : pour chaque projet, sa clé Jira et le statut qui veut dire bon pour la MEP.",
+                  "Préparer la MEP ouvre un agent qui liste vos tickets dans ce statut, vérifie que leurs features sont passées en staging et attend votre feu vert.",
+                  "L’agent crée la release depuis main, y merge les features, ouvre la PR vers main, puis après votre merge pose le tag, nettoie et merge main dans staging.",
+                  "Après le merge, l’agent commente les tickets Jira livrés, les passe dans le statut d’après MEP du projet et les réaffecte à son PO, avec un compte Jira de l’extension."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.4.0",
           "commit": "62c193b10c8707db72ea6d28a8ae88d624f48be2",
