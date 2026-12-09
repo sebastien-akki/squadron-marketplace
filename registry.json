@@ -67,5 +67,8 @@
   },
   "saisie-temps": {
     "repository": "https://github.com/sebastien-akki/squadron-saisie-temps"
+  },
+  "relecture": {
+    "repository": "https://github.com/sebastien-akki/squadron-relecture"
   }
 }
