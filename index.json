@@ -1466,13 +1466,25 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iI0U4QTMzRCIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xMCA3aDlsNSA1djEyYTEgMSAwIDAgMS0xIDFIMTBhMSAxIDAgMCAxLTEtMVY4YTEgMSAwIDAgMSAxLTFaIi8+PHBhdGggZmlsbD0iI0U4QTMzRCIgZD0iTTE5IDd2NGExIDEgMCAwIDAgMSAxaDR6TTEyIDE1aDh2MS42aC04em0wIDMuNWg4djEuNmgtOHptMCAzLjVoNXYxLjZoLTV6Ii8+PC9zdmc+Cg==",
       "repository": "https://github.com/sebastien-akki/squadron-notes",
-      "version": "0.3.0",
-      "commit": "f06257881e01275b641303c032c8fe28ab5ee8df",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/notes-0.3.0/notes-0.3.0.tar.gz",
-      "sha256": "9b1d81e0cc22ddea9828d164f0f16e5d45c19e53614c7eb2e44fff83a16fe2ff",
+      "version": "0.3.1",
+      "commit": "0b1fbdcf2046bc4222166bf65ecc04953a62c660",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/notes-0.3.1/notes-0.3.1.tar.gz",
+      "sha256": "fcd4e89b34e80a9410c53c0d44e043458bb7c09d62e53600b1e39c90d8e1b286",
       "squadron": ">=0.73.0",
       "permissions": {},
       "changelog": [
+        {
+          "version": "0.3.1",
+          "date": "2026-12-09",
+          "notes": {
+            "en": [
+              "The panel speaks the language you chose in Squadron's settings, from Squadron 0.86, and switches as soon as you change it."
+            ],
+            "fr": [
+              "Le panneau parle la langue choisie dans les réglages de Squadron, à partir de Squadron 0.86, et en change dès que vous la changez."
+            ]
+          }
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-09",
@@ -1533,6 +1545,86 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.3.1",
+          "commit": "0b1fbdcf2046bc4222166bf65ecc04953a62c660",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/notes-0.3.1/notes-0.3.1.tar.gz",
+          "sha256": "fcd4e89b34e80a9410c53c0d44e043458bb7c09d62e53600b1e39c90d8e1b286",
+          "squadron": ">=0.73.0",
+          "permissions": {},
+          "changelog": [
+            {
+              "version": "0.3.1",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The panel speaks the language you chose in Squadron's settings, from Squadron 0.86, and switches as soon as you change it."
+                ],
+                "fr": [
+                  "Le panneau parle la langue choisie dans les réglages de Squadron, à partir de Squadron 0.86, et en change dès que vous la changez."
+                ]
+              }
+            },
+            {
+              "version": "0.3.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "Open items, at the top of the list: the unticked checklist lines of every note, ticked in place, with Undo.",
+                  "Pin or unpin a note right from the list, and see how far each checklist has gone.",
+                  "Read and Edit are tabs, and the main button says what it puts in your message: the selection or the note.",
+                  "Deleting a note asks in the note, names it, and lets you cancel.",
+                  "Retry a save that failed.",
+                  "Links in a note open in your browser when you read it.",
+                  "The keyboard focus shows everywhere, and the panel follows Squadron's look."
+                ],
+                "fr": [
+                  "« À faire » en tête de liste : les cases non cochées de toutes vos notes, à cocher sur place, avec Annuler.",
+                  "Épinglez ou désépinglez une note depuis la liste, et voyez où en est chaque liste de cases.",
+                  "Lire et Modifier sont des onglets, et le bouton principal dit ce qu’il met dans votre message : la sélection ou la note.",
+                  "Supprimer une note se confirme dans la note, qui est nommée, et peut s’annuler.",
+                  "Réessayez un enregistrement qui a échoué.",
+                  "Les liens d’une note s’ouvrent dans votre navigateur quand vous la lisez.",
+                  "Le focus clavier se voit partout, et le panneau suit l’apparence de Squadron."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "Pin a note to keep it at the top of the list.",
+                  "Read a note with its Markdown shown: headings, lists, bold and code, and checklists you tick with one click.",
+                  "Put in my message sends only the selected text when there is a selection.",
+                  "Escape goes back to the list."
+                ],
+                "fr": [
+                  "Épinglez une note pour la garder en tête de liste.",
+                  "Lisez une note avec son Markdown mis en forme : titres, listes, gras et code, et des cases à cocher d’un clic.",
+                  "Mettre dans mon message n’envoie que le texte sélectionné quand il y en a.",
+                  "Échap revient à la liste."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-20",
+              "notes": {
+                "en": [
+                  "First version: private notes for each project in a panel next to your agents, saved as you type.",
+                  "Put a note in your message in one click.",
+                  "Agents can list, read and add to the notes of their project with `notes_list`, `notes_read` and `notes_append`."
+                ],
+                "fr": [
+                  "Première version : des notes privées pour chaque projet, dans un panneau à côté de vos agents, enregistrées pendant la frappe.",
+                  "Mettre une note dans votre message en un clic.",
+                  "Les agents peuvent lister, lire et compléter les notes de leur projet avec `notes_list`, `notes_read` et `notes_append`."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.3.0",
           "commit": "f06257881e01275b641303c032c8fe28ab5ee8df",
