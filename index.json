@@ -2347,13 +2347,14 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CiAgPHJlY3QgeD0iMTYiIHk9IjE2IiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQ4MCIgcng9IjExMCIgcnk9IjExMCIgZmlsbD0iIzViOGRlZiIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI2MiIgcj0iMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjYiLz4KICA8IS0tIGFpZ3VpbGxlcyAtLT4KICA8bGluZSB4MT0iMjU2IiB5MT0iMjYyIiB4Mj0iMjU2IiB5Mj0iMTcwIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSIyNTYiIHkxPSIyNjIiIHgyPSIzMjQiIHkyPSIyOTAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjYyIiByPSIyMCIgZmlsbD0iI2ZmZmZmZiIvPgogIDwhLS0gYm91dG9uIGR1IGNocm9ubyAtLT4KICA8cmVjdCB4PSIyMjYiIHk9Ijc0IiB3aWR0aD0iNjAiIGhlaWdodD0iMzQiIHJ4PSIxMiIgZmlsbD0iI2ZmZmZmZiIvPgo8L3N2Zz4K",
       "repository": "https://github.com/sebastien-akki/squadron-saisie-temps",
-      "version": "0.4.0",
-      "commit": "01463e2af0b531b88b1a802b1ca27e611c7491b0",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/saisie-temps-0.4.0/saisie-temps-0.4.0.tar.gz",
-      "sha256": "c8a564615305939fe33d031af85f92032625442d1c044cde4f31533eb1574aa8",
-      "squadron": ">=0.71.0",
+      "version": "0.5.0",
+      "commit": "b0d60dd495d303be1cefe0ba369095a5c2e8cbd6",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/saisie-temps-0.5.0/saisie-temps-0.5.0.tar.gz",
+      "sha256": "d01931a30ecae9fc48ec5fd7aa9dbc0cbcd1d736ab7d4bd3eef34887ecc2421e",
+      "squadron": ">=0.86.0",
       "permissions": {
         "network": [
+          "accounts.google.com",
           "oauth2.googleapis.com",
           "sheets.googleapis.com",
           "www.googleapis.com",
@@ -2367,6 +2368,30 @@
         ]
       },
       "changelog": [
+        {
+          "version": "0.5.0",
+          "date": "2026-12-09",
+          "notes": {
+            "en": [
+              "A new layout: tabs on top (Week, Month, Export, Import, Settings), the timer and the five days on the left, the week grouped by project in the middle, what waits to be charged on the right.",
+              "The week is a grid you fill from the keyboard: arrows, Enter, Ctrl D to duplicate, Ctrl Del to delete then Undo. Select lines to duplicate, move or delete them together.",
+              "To charge gathers your agents' time and your meetings with their split per day; Add all takes them in one click.",
+              "A day not at 1, a forgotten timer and a week not sent show in copper, without a window opening over the page.",
+              "Export shows the last five weeks and what was sent, then one table of what leaves with its preview; Send all writes, posts and sends after a single confirmation.",
+              "Google sign-in opens your browser and Squadron receives the answer: nothing to paste. Google's access now stays in the system keyring: sign in to Google once more after the update.",
+              "The panel and the notifications follow Squadron's language. Requires Squadron 0.86.0."
+            ],
+            "fr": [
+              "Une nouvelle mise en page : des onglets en haut (Semaine, Mois, Export, Import, Réglages), le chrono et les cinq jours à gauche, la semaine regroupée par projet au centre, ce qui attend d’être imputé à droite.",
+              "La semaine est une grille que vous remplissez au clavier : flèches, Entrée, Ctrl D pour dupliquer, Ctrl Suppr pour supprimer puis Annuler. Sélectionnez des lignes pour les dupliquer, les déplacer ou les supprimer ensemble.",
+              "À imputer réunit le temps de vos agents et vos réunions avec leur répartition par jour ; Tout ajouter les prend en un clic.",
+              "Un jour pas à 1, un chrono oublié et une semaine non envoyée s’affichent en cuivre, sans fenêtre qui s’ouvre par-dessus la page.",
+              "L’export montre les cinq dernières semaines et ce qui est parti, puis une seule table de ce qui part avec son aperçu ; Tout envoyer écrit, publie et envoie après une seule confirmation.",
+              "La connexion à Google ouvre votre navigateur et Squadron reçoit la réponse : plus rien à coller. L’accès Google reste désormais dans le trousseau du système : reconnectez-vous une fois à Google après la mise à jour.",
+              "Le panneau et les notifications suivent la langue de Squadron. Nécessite Squadron 0.86.0."
+            ]
+          }
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-03",
@@ -2435,6 +2460,120 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.5.0",
+          "commit": "b0d60dd495d303be1cefe0ba369095a5c2e8cbd6",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/saisie-temps-0.5.0/saisie-temps-0.5.0.tar.gz",
+          "sha256": "d01931a30ecae9fc48ec5fd7aa9dbc0cbcd1d736ab7d4bd3eef34887ecc2421e",
+          "squadron": ">=0.86.0",
+          "permissions": {
+            "network": [
+              "accounts.google.com",
+              "oauth2.googleapis.com",
+              "sheets.googleapis.com",
+              "www.googleapis.com",
+              "slack.com"
+            ],
+            "agents": [
+              "activity"
+            ],
+            "projects": [
+              "read"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.5.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "A new layout: tabs on top (Week, Month, Export, Import, Settings), the timer and the five days on the left, the week grouped by project in the middle, what waits to be charged on the right.",
+                  "The week is a grid you fill from the keyboard: arrows, Enter, Ctrl D to duplicate, Ctrl Del to delete then Undo. Select lines to duplicate, move or delete them together.",
+                  "To charge gathers your agents' time and your meetings with their split per day; Add all takes them in one click.",
+                  "A day not at 1, a forgotten timer and a week not sent show in copper, without a window opening over the page.",
+                  "Export shows the last five weeks and what was sent, then one table of what leaves with its preview; Send all writes, posts and sends after a single confirmation.",
+                  "Google sign-in opens your browser and Squadron receives the answer: nothing to paste. Google's access now stays in the system keyring: sign in to Google once more after the update.",
+                  "The panel and the notifications follow Squadron's language. Requires Squadron 0.86.0."
+                ],
+                "fr": [
+                  "Une nouvelle mise en page : des onglets en haut (Semaine, Mois, Export, Import, Réglages), le chrono et les cinq jours à gauche, la semaine regroupée par projet au centre, ce qui attend d’être imputé à droite.",
+                  "La semaine est une grille que vous remplissez au clavier : flèches, Entrée, Ctrl D pour dupliquer, Ctrl Suppr pour supprimer puis Annuler. Sélectionnez des lignes pour les dupliquer, les déplacer ou les supprimer ensemble.",
+                  "À imputer réunit le temps de vos agents et vos réunions avec leur répartition par jour ; Tout ajouter les prend en un clic.",
+                  "Un jour pas à 1, un chrono oublié et une semaine non envoyée s’affichent en cuivre, sans fenêtre qui s’ouvre par-dessus la page.",
+                  "L’export montre les cinq dernières semaines et ce qui est parti, puis une seule table de ce qui part avec son aperçu ; Tout envoyer écrit, publie et envoie après une seule confirmation.",
+                  "La connexion à Google ouvre votre navigateur et Squadron reçoit la réponse : plus rien à coller. L’accès Google reste désormais dans le trousseau du système : reconnectez-vous une fois à Google après la mise à jour.",
+                  "Le panneau et les notifications suivent la langue de Squadron. Nécessite Squadron 0.86.0."
+                ]
+              }
+            },
+            {
+              "version": "0.4.0",
+              "date": "2026-12-03",
+              "notes": {
+                "en": [
+                  "Agents can read a week of your time sheet and, when you ask them, add time to it: a weekday, a project, a subject and a value in the same formats as the panel.",
+                  "A line you edit in the panel now only writes the cells you changed: time added meanwhile by an agent, the timer or a suggestion is kept."
+                ],
+                "fr": [
+                  "Vos agents peuvent lire une semaine de votre saisie et, quand vous le leur demandez, y ajouter du temps : un jour de semaine, un projet, un sujet et une valeur aux mêmes formats que le panneau.",
+                  "Une ligne modifiée dans le panneau n’écrit plus que les cellules changées : le temps ajouté entre-temps par un agent, le chrono ou une suggestion est conservé."
+                ]
+              }
+            },
+            {
+              "version": "0.3.0",
+              "date": "2026-11-30",
+              "notes": {
+                "en": [
+                  "A Time sheet page in the header’s Extensions menu: the whole time sheet without opening an agent, or in its own window with the page’s Window button. Requires Squadron 0.71.0."
+                ],
+                "fr": [
+                  "Une page Saisie de temps dans le menu Extensions de l’en-tête : toute la saisie sans ouvrir d’agent, ou dans sa propre fenêtre avec le bouton Fenêtre de la page. Nécessite Squadron 0.71.0."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "Weekly export › Jira sends the week's time on Jira tickets as worklogs, one per ticket and day; a second send updates or deletes them.",
+                  "Jira sites are accounts in the extension's settings, next to the Google client, whose server is now `oauth2.googleapis.com`."
+                ],
+                "fr": [
+                  "Export hebdomadaire › Jira envoie le temps de la semaine passé sur des tickets Jira en worklogs, un par ticket et par jour ; un nouvel envoi les met à jour ou les supprime.",
+                  "Les sites Jira sont des comptes dans les réglages de l’extension, à côté du client Google, dont le serveur est désormais `oauth2.googleapis.com`."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-20",
+              "notes": {
+                "en": [
+                  "First version in Squadron: the week's entries, the timer, the Google Sheets timesheet export and import, and the Slack report, as in the desktop app.",
+                  "The time your Squadron agents spent on each subject is proposed for the week; nothing is charged until you click Add.",
+                  "Your Google Calendar meetings of the week, to charge in one click.",
+                  "A day takes `1h30`, `45min` or `9h-10h30` as well as a fraction of a day.",
+                  "A Month page: the calendar of your daily totals and the month's summary by project and subject.",
+                  "Optional timesheet export every Friday at the hour you choose.",
+                  "Takes over the desktop app's data from its files.",
+                  "The panel, its messages and the notifications follow the system language: English or French."
+                ],
+                "fr": [
+                  "Première version dans Squadron : la saisie de la semaine, le chrono, l’export et l’import de la timesheet Google Sheets, et le rapport Slack, comme dans l’application de bureau.",
+                  "Le temps passé par vos agents Squadron sur chaque sujet est proposé pour la semaine ; rien n’est imputé avant votre clic sur Ajouter.",
+                  "Vos réunions Google Agenda de la semaine, à imputer en un clic.",
+                  "Un jour accepte `1h30`, `45min` ou `9h-10h30` en plus d’une fraction de journée.",
+                  "Une page Mois : le calendrier de vos totaux par jour et la synthèse du mois par projet et par sujet.",
+                  "Export de la timesheet chaque vendredi à l’heure choisie, en option.",
+                  "Reprend les données de l’application de bureau depuis ses fichiers.",
+                  "Le panneau, ses messages et les notifications suivent la langue du système : anglais ou français."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.4.0",
           "commit": "01463e2af0b531b88b1a802b1ca27e611c7491b0",
