@@ -1228,10 +1228,10 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkI5MjNDIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMyIgeT0iNSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE0IiByeD0iMyIvPjxwYXRoIGQ9Ik0zLjUgN2w4LjUgNiA4LjUtNiIvPjwvc3ZnPgo=",
       "repository": "https://github.com/sebastien-akki/squadron-mails",
-      "version": "0.2.1",
-      "commit": "96d2a4e12adf09b2e286fc23d530bdf7651a24f5",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/mails-0.2.1/mails-0.2.1.tar.gz",
-      "sha256": "d91d9549e1767041dd266c0fd206217bb203387522881fdeb24a642cd4890b4b",
+      "version": "0.2.2",
+      "commit": "ce4b04c4842a5fadcef61bbc305823fc208b176d",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/mails-0.2.2/mails-0.2.2.tar.gz",
+      "sha256": "67e966dc849ec6110e82c7e322d69b9bfae581dcfcba8f281658aa41ae9d7ffb",
       "squadron": ">=0.86.0",
       "permissions": {
         "exec": [
@@ -1243,6 +1243,18 @@
         ]
       },
       "changelog": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-11",
+          "notes": {
+            "en": [
+              "Built with the extension library Squadron publishes, with nothing changed in what you see."
+            ],
+            "fr": [
+              "Construite avec la bibliothèque d’extensions que publie Squadron, sans rien changer à ce que vous voyez."
+            ]
+          }
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-09",
@@ -1307,6 +1319,98 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.2.2",
+          "commit": "ce4b04c4842a5fadcef61bbc305823fc208b176d",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/mails-0.2.2/mails-0.2.2.tar.gz",
+          "sha256": "67e966dc849ec6110e82c7e322d69b9bfae581dcfcba8f281658aa41ae9d7ffb",
+          "squadron": ">=0.86.0",
+          "permissions": {
+            "exec": [
+              "curl",
+              "lando"
+            ],
+            "projects": [
+              "read"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.2.2",
+              "date": "2026-12-11",
+              "notes": {
+                "en": [
+                  "Built with the extension library Squadron publishes, with nothing changed in what you see."
+                ],
+                "fr": [
+                  "Construite avec la bibliothèque d’extensions que publie Squadron, sans rien changer à ce que vous voyez."
+                ]
+              }
+            },
+            {
+              "version": "0.2.1",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The extension's messages come in Squadron's language from the first one, as Squadron gives it, and follow it when you change it.",
+                  "Needs Squadron 0.86.0."
+                ],
+                "fr": [
+                  "Les messages de l’extension arrivent dans la langue de Squadron dès le premier, telle que Squadron la donne, et la suivent quand vous la changez.",
+                  "Demande Squadron 0.86.0."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "Several mailers per project, one tab each in the panel: the project's Lando Mailpit or MailHog as Local, then those you add for a staging server or production.",
+                  "Mailpit, MailHog, MailCatcher, smtp4dev and Mailtrap.",
+                  "Extensions › Mails, in the header, holds the mailers of every project and the projects each one shows in. A panel's + and Edit open it. It replaces the Mailpit address setting.",
+                  "Passwords and Mailtrap tokens stay in the system keyring; Squadron sends them to their host only.",
+                  "Production mailers are read-only and closed to agents by default, with a PROD tag in the panel.",
+                  "New panel: the newest mail open with its links first, the other mails grouped by day above it, search chips, a status bar, Watch every 5 seconds and the keyboard.",
+                  "Links in a mail open in your browser.",
+                  "Delete all says how many mails go, the whole mailbox's, also during a search.",
+                  "When a mailer does not answer, the last list stays dimmed and a guide says what to check.",
+                  "`mails_list` and `mails_read` take a `mailer`.",
+                  "The panel and its messages follow Squadron's language, also when you change it (from Squadron 0.86).",
+                  "Needs Squadron 0.81.0."
+                ],
+                "fr": [
+                  "Plusieurs mailers par projet, un onglet chacun dans le panneau : le Mailpit ou le MailHog Lando du projet en Local, puis ceux que vous ajoutez pour une préprod ou la production.",
+                  "Mailpit, MailHog, MailCatcher, smtp4dev et Mailtrap.",
+                  "Extensions › Mails, dans l’en-tête, réunit les mailers de tous les projets et les projets où chacun s’affiche. Le + et Modifier d’un panneau l’ouvrent. Il remplace le réglage de l’adresse de Mailpit.",
+                  "Les mots de passe et les jetons Mailtrap restent dans le trousseau du système ; Squadron ne les envoie qu’à leur hôte.",
+                  "Les mailers de production sont en lecture seule et fermés aux agents par défaut, avec une étiquette PROD dans le panneau.",
+                  "Nouveau panneau : le dernier mail ouvert avec ses liens d’abord, les autres mails groupés par jour au-dessus, des puces de recherche, une barre d’état, la surveillance toutes les 5 secondes et le clavier.",
+                  "Les liens d’un mail s’ouvrent dans votre navigateur.",
+                  "Tout effacer dit combien de mails partent, ceux de toute la boîte, même pendant une recherche.",
+                  "Quand un mailer ne répond pas, la dernière liste reste grisée et un guide dit quoi vérifier.",
+                  "`mails_list` et `mails_read` prennent un `mailer`.",
+                  "Le panneau et ses messages suivent la langue de Squadron, même quand vous la changez (à partir de Squadron 0.86).",
+                  "Demande Squadron 0.81.0."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "First version: the mails caught by the project's Mailpit in a panel, with search, text, links and HTML.",
+                  "Agents can find and read them with `mails_list` and `mails_read`."
+                ],
+                "fr": [
+                  "Première version : les mails attrapés par le Mailpit du projet dans un panneau, avec recherche, texte, liens et HTML.",
+                  "Les agents peuvent les retrouver et les lire avec `mails_list` et `mails_read`."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.1",
           "commit": "96d2a4e12adf09b2e286fc23d530bdf7651a24f5",
