@@ -4423,6 +4423,129 @@
       ]
     },
     {
+      "id": "taches",
+      "name": {
+        "en": "Tasks",
+        "fr": "Tâches"
+      },
+      "description": {
+        "en": "Your ordered task list across every client: what to do now and next, linked to Jira tickets, pull requests, Chrome tab groups and agents.",
+        "fr": "Votre liste de tâches ordonnée, tous clients confondus : ce qu’il faut faire maintenant et ensuite, reliée aux tickets Jira, aux pull requests, aux groupes d’onglets Chrome et aux agents."
+      },
+      "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzREMzk5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNCIvPjxwYXRoIGQ9Ik04IDEyLjVsMyAzIDUtNiIvPjwvc3ZnPgo=",
+      "repository": "https://github.com/sebastien-akki/squadron-taches",
+      "version": "0.1.0",
+      "commit": "4695bd0b1f5f76d0d5df99a6a3ff91e5b953cbdf",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/taches-0.1.0/taches-0.1.0.tar.gz",
+      "sha256": "8abe8b6033a8b500918c72bf5d19b87d681ee62d536aa477353784c1e252cb3f",
+      "squadron": ">=0.84.0",
+      "permissions": {
+        "exec": [
+          "./bin/chrome-groups"
+        ],
+        "agents": [
+          "read",
+          "activity",
+          "show"
+        ]
+      },
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-10",
+          "notes": {
+            "en": [
+              "The Tasks page, from the Extensions menu: add a task by a title, a Jira key or a link, keep it in order and rename it from its card.",
+              "An ordered list with the task to do Now on top and the others Next: drag a task to reorder it, finish it, reopen it.",
+              "Three notes per task: where it stands, the next step and who it waits for. An agent linked to the task can write them with the note tool.",
+              "Links with their live state: Jira tickets, Bitbucket pull requests and pipelines. When a site refuses or is unreachable, the last known state stays, marked old, with the error and a button to connect or fix the account.",
+              "A Bitbucket pipeline link is found by its number even when Bitbucket does not return it directly, and an old state shows the time it dates from.",
+              "The Overview counts once each task whose pull request was approved, merged or declined, or whose build or pipeline failed, until you open it.",
+              "Jira and Bitbucket accounts in Settings, with the scopes to copy for the Bitbucket token.",
+              "Agents on a task: start a New agent in the task's project or link one that runs, and see its state. An agent whose name holds the task's Jira key links itself, and stays off once you unlink it.",
+              "Linking an agent to a task moves it away from any other task, so its notes always land in one place.",
+              "Follow-ups: the https pages you check regularly, grouped by client, opened in your browser.",
+              "Import your Chrome tab groups, from the profile folder set in Settings: Work makes a task with its tabs as links, or follow-ups for a ♨ group, Private makes the group disappear for good.",
+              "Until a group is marked Work, the Chrome script returns only its id, its name and a hash of the name; pinned and ungrouped tabs are never read.",
+              "Needs Squadron 0.84.0 or later."
+            ],
+            "fr": [
+              "La page Tâches, depuis le menu Extensions : ajoutez une tâche par un titre, une clé Jira ou un lien, gardez-les en ordre et renommez-les depuis leur fiche.",
+              "Une liste ordonnée avec la tâche à faire Maintenant en tête et les autres Ensuite : glissez une tâche pour la réordonner, terminez-la, rouvrez-la.",
+              "Trois notes par tâche : où elle en est, la prochaine étape et qui elle attend. Un agent lié à la tâche peut les écrire avec l’outil note.",
+              "Des liens avec leur état en direct : tickets Jira, pull requests et pipelines Bitbucket. Quand un site refuse ou ne répond pas, le dernier état connu reste, marqué ancien, avec l’erreur et un bouton pour connecter ou corriger le compte.",
+              "Un lien de pipeline Bitbucket est retrouvé par son numéro même quand Bitbucket ne le renvoie pas directement, et un état ancien indique l’heure dont il date.",
+              "La vue d’ensemble compte une fois chaque tâche dont une pull request a été approuvée, fusionnée ou refusée, ou dont un build ou un pipeline a échoué, jusqu’à ce que vous l’ouvriez.",
+              "Des comptes Jira et Bitbucket dans les Réglages, avec les portées à copier pour le jeton Bitbucket.",
+              "Des agents sur une tâche : lancez un Nouvel agent dans le projet de la tâche ou liez-en un qui tourne, et voyez son état. Un agent dont le nom contient la clé Jira de la tâche s’y lie de lui-même, et n’y revient plus une fois détaché.",
+              "Lier un agent à une tâche le retire de toute autre tâche, pour que ses notes arrivent toujours au même endroit.",
+              "Des suivis : les pages https que vous consultez régulièrement, rangées par client, ouvertes dans votre navigateur.",
+              "Importez vos groupes d’onglets Chrome, depuis le dossier de profil des Réglages : Travail crée une tâche avec ses onglets en liens, ou des suivis pour un groupe ♨, Privé fait disparaître le groupe pour de bon.",
+              "Tant qu’un groupe n’est pas classé Travail, le script Chrome n’en renvoie que l’identifiant, le nom et une empreinte du nom ; les onglets épinglés et hors groupe ne sont jamais lus.",
+              "Demande Squadron 0.84.0 ou plus récent."
+            ]
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "commit": "4695bd0b1f5f76d0d5df99a6a3ff91e5b953cbdf",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/taches-0.1.0/taches-0.1.0.tar.gz",
+          "sha256": "8abe8b6033a8b500918c72bf5d19b87d681ee62d536aa477353784c1e252cb3f",
+          "squadron": ">=0.84.0",
+          "permissions": {
+            "exec": [
+              "./bin/chrome-groups"
+            ],
+            "agents": [
+              "read",
+              "activity",
+              "show"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.1.0",
+              "date": "2026-12-10",
+              "notes": {
+                "en": [
+                  "The Tasks page, from the Extensions menu: add a task by a title, a Jira key or a link, keep it in order and rename it from its card.",
+                  "An ordered list with the task to do Now on top and the others Next: drag a task to reorder it, finish it, reopen it.",
+                  "Three notes per task: where it stands, the next step and who it waits for. An agent linked to the task can write them with the note tool.",
+                  "Links with their live state: Jira tickets, Bitbucket pull requests and pipelines. When a site refuses or is unreachable, the last known state stays, marked old, with the error and a button to connect or fix the account.",
+                  "A Bitbucket pipeline link is found by its number even when Bitbucket does not return it directly, and an old state shows the time it dates from.",
+                  "The Overview counts once each task whose pull request was approved, merged or declined, or whose build or pipeline failed, until you open it.",
+                  "Jira and Bitbucket accounts in Settings, with the scopes to copy for the Bitbucket token.",
+                  "Agents on a task: start a New agent in the task's project or link one that runs, and see its state. An agent whose name holds the task's Jira key links itself, and stays off once you unlink it.",
+                  "Linking an agent to a task moves it away from any other task, so its notes always land in one place.",
+                  "Follow-ups: the https pages you check regularly, grouped by client, opened in your browser.",
+                  "Import your Chrome tab groups, from the profile folder set in Settings: Work makes a task with its tabs as links, or follow-ups for a ♨ group, Private makes the group disappear for good.",
+                  "Until a group is marked Work, the Chrome script returns only its id, its name and a hash of the name; pinned and ungrouped tabs are never read.",
+                  "Needs Squadron 0.84.0 or later."
+                ],
+                "fr": [
+                  "La page Tâches, depuis le menu Extensions : ajoutez une tâche par un titre, une clé Jira ou un lien, gardez-les en ordre et renommez-les depuis leur fiche.",
+                  "Une liste ordonnée avec la tâche à faire Maintenant en tête et les autres Ensuite : glissez une tâche pour la réordonner, terminez-la, rouvrez-la.",
+                  "Trois notes par tâche : où elle en est, la prochaine étape et qui elle attend. Un agent lié à la tâche peut les écrire avec l’outil note.",
+                  "Des liens avec leur état en direct : tickets Jira, pull requests et pipelines Bitbucket. Quand un site refuse ou ne répond pas, le dernier état connu reste, marqué ancien, avec l’erreur et un bouton pour connecter ou corriger le compte.",
+                  "Un lien de pipeline Bitbucket est retrouvé par son numéro même quand Bitbucket ne le renvoie pas directement, et un état ancien indique l’heure dont il date.",
+                  "La vue d’ensemble compte une fois chaque tâche dont une pull request a été approuvée, fusionnée ou refusée, ou dont un build ou un pipeline a échoué, jusqu’à ce que vous l’ouvriez.",
+                  "Des comptes Jira et Bitbucket dans les Réglages, avec les portées à copier pour le jeton Bitbucket.",
+                  "Des agents sur une tâche : lancez un Nouvel agent dans le projet de la tâche ou liez-en un qui tourne, et voyez son état. Un agent dont le nom contient la clé Jira de la tâche s’y lie de lui-même, et n’y revient plus une fois détaché.",
+                  "Lier un agent à une tâche le retire de toute autre tâche, pour que ses notes arrivent toujours au même endroit.",
+                  "Des suivis : les pages https que vous consultez régulièrement, rangées par client, ouvertes dans votre navigateur.",
+                  "Importez vos groupes d’onglets Chrome, depuis le dossier de profil des Réglages : Travail crée une tâche avec ses onglets en liens, ou des suivis pour un groupe ♨, Privé fait disparaître le groupe pour de bon.",
+                  "Tant qu’un groupe n’est pas classé Travail, le script Chrome n’en renvoie que l’identifiant, le nom et une empreinte du nom ; les onglets épinglés et hors groupe ne sont jamais lus.",
+                  "Demande Squadron 0.84.0 ou plus récent."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "theme-darcula",
       "name": {
         "en": "Darcula theme",
