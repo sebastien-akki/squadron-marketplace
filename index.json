@@ -13,10 +13,10 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN0NDNDdDIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiByeD0iNCIvPjxwYXRoIGQ9Ik03LjUgMTIuNWwzIDMgNi03Ii8+PC9zdmc+Cg==",
       "repository": "https://github.com/sebastien-akki/squadron-checks",
-      "version": "0.2.1",
-      "commit": "87003833ed0a2d31fcc03b3c3e6daa3c744ad532",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/checks-0.2.1/checks-0.2.1.tar.gz",
-      "sha256": "8d990f7990b3190e89847c7ee200464eac4e02232cb931b02ce832ac72e5b320",
+      "version": "0.2.2",
+      "commit": "10dee267cc6021a30622cf45808debaac17f040c",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/checks-0.2.2/checks-0.2.2.tar.gz",
+      "sha256": "aef2b51d7d1e70b40dcdfc80b7fe8fae5f767629d8911d924fdcb19af9ecf38a",
       "squadron": ">=0.86.0",
       "permissions": {
         "exec": [
@@ -26,6 +26,18 @@
         ]
       },
       "changelog": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-11",
+          "notes": {
+            "en": [
+              "Built with the extension library of Squadron 0.86: nothing changes in use."
+            ],
+            "fr": [
+              "Construite avec la bibliothèque d’extensions de Squadron 0.86 : rien ne change à l’usage."
+            ]
+          }
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-09",
@@ -82,6 +94,88 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.2.2",
+          "commit": "10dee267cc6021a30622cf45808debaac17f040c",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/checks-0.2.2/checks-0.2.2.tar.gz",
+          "sha256": "aef2b51d7d1e70b40dcdfc80b7fe8fae5f767629d8911d924fdcb19af9ecf38a",
+          "squadron": ">=0.86.0",
+          "permissions": {
+            "exec": [
+              "git",
+              "docker",
+              "id"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.2.2",
+              "date": "2026-12-11",
+              "notes": {
+                "en": [
+                  "Built with the extension library of Squadron 0.86: nothing changes in use."
+                ],
+                "fr": [
+                  "Construite avec la bibliothèque d’extensions de Squadron 0.86 : rien ne change à l’usage."
+                ]
+              }
+            },
+            {
+              "version": "0.2.1",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The panel and the chip on the agent's row follow the language chosen in Squadron's preferences, even before the panel is first opened.",
+                  "Needs Squadron 0.86.0 or later."
+                ],
+                "fr": [
+                  "Le panneau et la pastille sur la ligne de l’agent suivent la langue choisie dans les préférences de Squadron, même avant la première ouverture du panneau.",
+                  "Nécessite Squadron 0.86.0 ou plus récent."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-12-07",
+              "notes": {
+                "en": [
+                  "The panel opens on the verdict, with Run again and Ask the agent to fix, then two tabs: Problems and Checks.",
+                  "A tag per check filters its problems, and a search narrows them by file or message. With a filter on, Ask the agent to fix sends only the problems shown.",
+                  "Each `file:line` opens the file at that line in Squadron's editor.",
+                  "The Checks tab shows the Docker image each check ran in, where the PHP version comes from, and turns the checks at the end of each turn on or off.",
+                  "A check that could not run shows in red with what it said, and old results are dimmed while a new check runs.",
+                  "The panel and the chip on the agent's row follow your language, English by default; the message that asks the agent to fix is always in English.",
+                  "Needs Squadron 0.70.0 or later."
+                ],
+                "fr": [
+                  "Le panneau s’ouvre sur le verdict, avec Relancer et Demander à l’agent de corriger, puis deux onglets : Problèmes et Contrôles.",
+                  "Une étiquette par contrôle filtre ses problèmes, et une recherche les restreint par fichier ou message. Avec un filtre actif, Demander à l’agent de corriger n’envoie que les problèmes affichés.",
+                  "Chaque `fichier:ligne` ouvre le fichier à cette ligne dans l’éditeur de Squadron.",
+                  "L’onglet Contrôles montre l’image Docker de chaque contrôle, d’où vient la version de PHP, et active ou coupe les contrôles à la fin de chaque tour.",
+                  "Un contrôle qui n’a pas pu tourner s’affiche en rouge avec ce qu’il a dit, et les anciens résultats sont estompés pendant un nouveau contrôle.",
+                  "Le panneau et la pastille sur la ligne de l’agent suivent votre langue, l’anglais par défaut ; le message qui demande à l’agent de corriger est toujours en anglais.",
+                  "Nécessite Squadron 0.70.0 ou plus récent."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "First version: at the end of each agent turn, php -l, PHPStan, PHP-CS-Fixer, YAML and Twig lint, composer validate and ESLint on the files the agent changed, each with the project's own config, in Docker.",
+                  "A green or red chip on the agent's row, the details in the Checks panel, and Ask the agent to fix.",
+                  "Agents can run the checks themselves with `checks_run`."
+                ],
+                "fr": [
+                  "Première version : à la fin de chaque tour d’agent, php -l, PHPStan, PHP-CS-Fixer, lint YAML et Twig, composer validate et ESLint sur les fichiers que l’agent a modifiés, chacun avec la configuration du projet, dans Docker.",
+                  "Une pastille verte ou rouge sur la ligne de l’agent, le détail dans le panneau Contrôles, et Demander à l’agent de corriger.",
+                  "Les agents peuvent lancer les contrôles eux-mêmes avec `checks_run`."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.2.1",
           "commit": "87003833ed0a2d31fcc03b3c3e6daa3c744ad532",
@@ -3109,10 +3203,10 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQTc4QkZBIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEyIDMuNWw5IDE1LjVIM3oiLz48cGF0aCBkPSJNMTIgMTB2NCIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTYuNiIgcj0iLjYiIGZpbGw9IiNBNzhCRkEiLz48L3N2Zz4K",
       "repository": "https://github.com/sebastien-akki/squadron-sentry",
-      "version": "0.4.0",
-      "commit": "f68099810bb4120da241e75f5fddbb612578ac37",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/sentry-0.4.0/sentry-0.4.0.tar.gz",
-      "sha256": "1f9d586ffec21a8b4fdd25dab6a31a31b37a8f635350da41655b315d64a08aef",
+      "version": "0.4.1",
+      "commit": "1d549074a1110271b27c8b1d96ae81b9e44bf16b",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/sentry-0.4.1/sentry-0.4.1.tar.gz",
+      "sha256": "9915ecdf8b4ca70addbe5fb693617555c048b004f02d3efbdcc001db3b63e469",
       "squadron": ">=0.86.0",
       "permissions": {
         "exec": [
@@ -3120,6 +3214,18 @@
         ]
       },
       "changelog": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-11",
+          "notes": {
+            "en": [
+              "Built on the extension library published by Squadron (API 1.32) instead of a copy taken from the app; nothing changes in use."
+            ],
+            "fr": [
+              "Construite sur la bibliothèque des extensions publiée par Squadron (API 1.32) au lieu d’une copie prise dans l’application ; rien ne change à l’usage."
+            ]
+          }
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-09",
@@ -3222,6 +3328,132 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.4.1",
+          "commit": "1d549074a1110271b27c8b1d96ae81b9e44bf16b",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/sentry-0.4.1/sentry-0.4.1.tar.gz",
+          "sha256": "9915ecdf8b4ca70addbe5fb693617555c048b004f02d3efbdcc001db3b63e469",
+          "squadron": ">=0.86.0",
+          "permissions": {
+            "exec": [
+              "claude"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.4.1",
+              "date": "2026-12-11",
+              "notes": {
+                "en": [
+                  "Built on the extension library published by Squadron (API 1.32) instead of a copy taken from the app; nothing changes in use."
+                ],
+                "fr": [
+                  "Construite sur la bibliothèque des extensions publiée par Squadron (API 1.32) au lieu d’une copie prise dans l’application ; rien ne change à l’usage."
+                ]
+              }
+            },
+            {
+              "version": "0.4.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The panel is now one table: the filters All, Same cause, Nothing to fix, Plan ready and Back replace the triage block, and the Triage and Plan columns show where each error stands.",
+                  "Each row shows the error's status (New, Back, Escalating), its users, events, age and last seen; the Users, Events, Age and Last headers sort the list.",
+                  "A click on a row unfolds its detail in place: Fix with an agent, Analyse and plan, Resolve, Ignore, Open in Sentry, the analysis with its date, and the stack trace.",
+                  "Ticked errors get a bar at the bottom to resolve, ignore or merge them. Merging and resolving all now ask in place, with Cancel, instead of a second click.",
+                  "Not seen for [n] days › List turns the table into that list, with Resolve and Resolve all.",
+                  "Keyboard: j and k move, x ticks, o opens, r resolves, i ignores, m merges, a analyses, f fixes, Esc closes, ? lists them all. The letters are the same in French.",
+                  "With several Sentry organizations, Projects lists the projects under each of them.",
+                  "Add an organization in the panel opens the account form in Settings.",
+                  "Below 560 px wide, the table keeps Error, Events and Last, and shows the triage and the plan under the title.",
+                  "The panel, the notifications, the triage and the analyses follow the language chosen in Squadron's Settings › Preferences. Needs Squadron 0.86."
+                ],
+                "fr": [
+                  "Le panneau est maintenant un seul tableau : les filtres Toutes, Même cause, Rien à corriger, Plan prêt et Revenues remplacent le bloc de tri, et les colonnes Tri et Plan disent où en est chaque erreur.",
+                  "Chaque ligne montre le statut de l’erreur (Nouvelle, Revenue, En hausse), ses utilisateurs, occurrences, âge et dernière occurrence ; les en-têtes Util., Occ., Âge et Vue trient la liste.",
+                  "Un clic sur une ligne déplie son détail sur place : Corriger avec un agent, Analyser et planifier, Résoudre, Ignorer, Ouvrir dans Sentry, l’analyse avec sa date, et la stack trace.",
+                  "Les erreurs cochées ont une barre en bas pour les résoudre, les ignorer ou les fusionner. Fusionner et tout résoudre demandent maintenant sur place, avec Annuler, au lieu d’un second clic.",
+                  "Sans occurrence depuis [n] jours › Lister fait du tableau cette liste, avec Résoudre et Tout résoudre.",
+                  "Clavier : j et k pour se déplacer, x pour cocher, o pour ouvrir, r pour résoudre, i pour ignorer, m pour fusionner, a pour analyser, f pour corriger, Échap pour fermer, ? pour les lister. Les lettres sont les mêmes qu’en anglais.",
+                  "Avec plusieurs organisations Sentry, Projets range les projets sous chacune d’elles.",
+                  "Ajouter une organisation, dans le panneau, ouvre le formulaire du compte dans Réglages.",
+                  "Sous 560 px de large, le tableau garde Erreur, Occ. et Vue, et montre le tri et le plan sous le titre.",
+                  "Le panneau, les notifications, le tri et les analyses suivent la langue choisie dans Réglages › Préférences de Squadron. Demande Squadron 0.86."
+                ]
+              }
+            },
+            {
+              "version": "0.3.1",
+              "date": "2026-11-27",
+              "notes": {
+                "en": [
+                  "Automatic analysis of each new or returning error is now off by default: several people following the same Sentry project would each analyse every error on their own plan. Analyse and plan stays on each error."
+                ],
+                "fr": [
+                  "L’analyse automatique de chaque erreur nouvelle ou revenue est maintenant coupée par défaut : plusieurs personnes suivant le même projet Sentry analyseraient chacune chaque erreur sur leur forfait. Analyser et planifier reste sur chaque erreur."
+                ]
+              }
+            },
+            {
+              "version": "0.3.0",
+              "date": "2026-11-27",
+              "notes": {
+                "en": [
+                  "The list shows the total of unresolved errors of the followed projects, and sorts by last seen, newest, most events or most users.",
+                  "Each error shows its events, its age and its users, with Resolve and Ignore on its right, and its detail on a click: events, users, first and last seen with dates, status, level, project.",
+                  "Check boxes select errors, or all of them, to resolve, ignore or merge at once; merging needs two errors of one Sentry project and a second click.",
+                  "A triage group's button now ticks its errors, to merge them from the selection."
+                ],
+                "fr": [
+                  "La liste donne le total des erreurs non résolues des projets suivis, et se trie par dernière occurrence, plus récentes, plus d’occurrences ou plus d’utilisateurs.",
+                  "Chaque erreur montre ses occurrences, son âge et ses utilisateurs, avec Résoudre et Ignorer à droite, et son détail d’un clic : occurrences, utilisateurs, première et dernière occurrence datées, statut, niveau, projet.",
+                  "Des cases à cocher sélectionnent des erreurs, ou toutes, pour les résoudre, les ignorer ou les fusionner d’un coup ; fusionner demande deux erreurs d’un même projet Sentry et un second clic.",
+                  "Le bouton d’un groupe du tri coche maintenant ses erreurs, pour les fusionner depuis la sélection."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-11-27",
+              "notes": {
+                "en": [
+                  "Triage by Haiku: issues of one project with the same cause grouped, with **Merge in Sentry**.",
+                  "Issues with nothing to fix (a deployment, a local environment, a test) set aside with their reason, to resolve or ignore one by one or all at once; they get no automatic analysis.",
+                  "**Not seen for [n] days › List**: the unresolved issues with no event for that many days, the number kept per project, to resolve when you choose.",
+                  "The analysis now writes a diagnosis, a numbered plan and what to check. **Analyse and plan** runs it on any issue when automatic analysis is off.",
+                  "**Fix with an agent** asks the agent to show its plan and wait for your go-ahead before changing any file.",
+                  "Merging and resolving all ask for a second click."
+                ],
+                "fr": [
+                  "Tri par Haiku : les erreurs d’un même projet de même cause regroupées, avec **Fusionner dans Sentry**.",
+                  "Les erreurs qui n’ont rien à corriger (une mise en production, un environnement local, un test) mises de côté avec leur raison, à résoudre ou ignorer une à une ou toutes d’un coup ; elles ne sont pas analysées automatiquement.",
+                  "**Sans occurrence depuis [n] jours › Lister** : les erreurs non résolues sans événement depuis ce nombre de jours, retenu par projet, à résoudre quand vous le décidez.",
+                  "L’analyse écrit maintenant un diagnostic, un plan numéroté et ce qu’il faut vérifier. **Analyser et planifier** la lance sur n’importe quelle erreur quand l’analyse automatique est coupée.",
+                  "**Corriger avec un agent** demande à l’agent de présenter son plan et d’attendre votre accord avant de modifier un fichier.",
+                  "Fusionner et tout résoudre demandent un second clic."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-11-24",
+              "notes": {
+                "en": [
+                  "First version: the unresolved Sentry errors of the projects you follow, in a panel next to your agents.",
+                  "Each new or returning error brings a notification and a fix proposed by Claude Code, which reads the repository without changing it: a diagnosis, a diff and what to check.",
+                  "Fix with an agent opens New agent with the error, the proposal and the stack trace; Resolve and Ignore act on Sentry.",
+                  "Agents can read the errors and their stack traces with `sentry_issues` and `sentry_issue`."
+                ],
+                "fr": [
+                  "Première version : les erreurs Sentry non résolues des projets que vous suivez, dans un panneau à côté de vos agents.",
+                  "Chaque erreur nouvelle ou revenue arrive avec une notification et une correction proposée par Claude Code, qui lit le dépôt sans le modifier : un diagnostic, un diff et ce qu’il faut vérifier.",
+                  "Corriger avec un agent ouvre Nouvel agent avec l’erreur, la proposition et la stack trace ; Résoudre et Ignorer agissent dans Sentry.",
+                  "Les agents peuvent lire les erreurs et leurs stack traces avec `sentry_issues` et `sentry_issue`."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.4.0",
           "commit": "f68099810bb4120da241e75f5fddbb612578ac37",
