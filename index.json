@@ -2456,10 +2456,10 @@
       },
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjBBNUZBIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTQgNWgxNnYxMUg5bC01IDR6Ii8+PHBhdGggZD0iTTkgMTAuNWwyIDIgNC00Ii8+PC9zdmc+Cg==",
       "repository": "https://github.com/sebastien-akki/squadron-relecture",
-      "version": "0.3.0",
-      "commit": "2845b83960ab2e835030d0394c08490d286a4d70",
-      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/relecture-0.3.0/relecture-0.3.0.tar.gz",
-      "sha256": "ad85efe0028cb4a54b6cc7b9057ac02238e8dcf087246e71260e68c964b5e57e",
+      "version": "0.3.1",
+      "commit": "15b2b2b65b4501b7cf8be08a9f63b9189a12a306",
+      "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/relecture-0.3.1/relecture-0.3.1.tar.gz",
+      "sha256": "66b26c6347586a610811ee5fdd88ef99682ace95f962794709cfee2d31698c4d",
       "squadron": ">=0.86.0",
       "permissions": {
         "exec": [
@@ -2467,6 +2467,18 @@
         ]
       },
       "changelog": [
+        {
+          "version": "0.3.1",
+          "date": "2026-12-11",
+          "notes": {
+            "en": [
+              "Same features, built against the extension API published for every extension (1.32.0) rather than Squadron's own repository."
+            ],
+            "fr": [
+              "Mêmes fonctions, construite avec l’API publiée pour toutes les extensions (1.32.0) plutôt que celle du dépôt de Squadron."
+            ]
+          }
+        },
         {
           "version": "0.3.0",
           "date": "2026-12-09",
@@ -2529,6 +2541,92 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.3.1",
+          "commit": "15b2b2b65b4501b7cf8be08a9f63b9189a12a306",
+          "archive": "https://github.com/sebastien-akki/squadron-marketplace/releases/download/relecture-0.3.1/relecture-0.3.1.tar.gz",
+          "sha256": "66b26c6347586a610811ee5fdd88ef99682ace95f962794709cfee2d31698c4d",
+          "squadron": ">=0.86.0",
+          "permissions": {
+            "exec": [
+              "git"
+            ]
+          },
+          "changelog": [
+            {
+              "version": "0.3.1",
+              "date": "2026-12-11",
+              "notes": {
+                "en": [
+                  "Same features, built against the extension API published for every extension (1.32.0) rather than Squadron's own repository."
+                ],
+                "fr": [
+                  "Mêmes fonctions, construite avec l’API publiée pour toutes les extensions (1.32.0) plutôt que celle du dépôt de Squadron."
+                ]
+              }
+            },
+            {
+              "version": "0.3.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "Follows Squadron's language (Settings › Preferences) everywhere, including the Jira tickets relecture_dette writes before the panel was ever opened, and switches as soon as you change it.",
+                  "Needs Squadron 0.86.0 or later."
+                ],
+                "fr": [
+                  "Suit la langue de Squadron (Réglages › Préférences) partout, y compris dans les tickets Jira que relecture_dette écrit avant toute ouverture du panneau, et change dès que vous la modifiez.",
+                  "Nécessite Squadron 0.86.0 ou plus récent."
+                ]
+              }
+            },
+            {
+              "version": "0.2.0",
+              "date": "2026-12-09",
+              "notes": {
+                "en": [
+                  "The panel follows Squadron's design: the debt and the round trips on one dense page, the Jira project and label behind Edit, empty, loading and error states, and keyboard shortcuts (/ J K X ↵ R M Esc).",
+                  "Debt: Open, Closed and All with their counts, a filter, sorting by column, and the pull request of each ticket.",
+                  "Select debt tickets, then Ask the agent to fix puts the request in your message to the agent.",
+                  "Round trips: All together or Before / after, a summary with the median, the mean under it and the change, and CSV export of the measure.",
+                  "Add a Jira account and Add a Bitbucket account open the account form from the panel.",
+                  "relecture_dette links the ticket to the review thread the remark comes from, and suggests a reply to post on the thread.",
+                  "Pre-review my branch applies the review prompt set in Squadron for the project, the one its pull request review uses.",
+                  "The panel speaks Squadron's language from Squadron 0.86, the system's before; texts sent to the agent stay in English.",
+                  "Needs Squadron 0.75.0 or later."
+                ],
+                "fr": [
+                  "Le panneau suit le design de Squadron : la dette et les allers-retours sur une seule page dense, le projet Jira et l’étiquette derrière Modifier, des états vide, chargement et erreur, et des raccourcis clavier (/ J K X ↵ R M Échap).",
+                  "Dette : Ouverts, Fermés et Tous avec leur nombre, un filtre, le tri par colonne et la PR de chaque ticket.",
+                  "Sélectionnez des tickets de dette, puis Demander à l’agent de corriger met la demande dans votre message à l’agent.",
+                  "Allers-retours : Toutes ensemble ou Avant / après, une synthèse avec la médiane, la moyenne dessous et l’évolution, et l’export CSV de la mesure.",
+                  "Ajouter un compte Jira et Ajouter un compte Bitbucket ouvrent le formulaire du compte depuis le panneau.",
+                  "relecture_dette relie le ticket au fil de relecture d’où vient la remarque, et propose une réponse à poster sur le fil.",
+                  "Pré-relire ma branche applique le prompt de relecture réglé dans Squadron pour le projet, celui de sa relecture des PR.",
+                  "Le panneau parle la langue de Squadron à partir de Squadron 0.86, celle du système avant ; les textes envoyés à l’agent restent en anglais.",
+                  "Nécessite Squadron 0.75.0 ou plus récent."
+                ]
+              }
+            },
+            {
+              "version": "0.1.0",
+              "date": "2026-12-01",
+              "notes": {
+                "en": [
+                  "First version: the relecture_dette tool lets an agent accept a review remark as debt, with a Jira ticket under the project's debt label that links the pull request.",
+                  "Project debt panel: the project's debt tickets, open ones first, with status, age and link, and open, closed and created this month counters.",
+                  "Round trips panel: delay to merge, review comments and rounds of the last merged Bitbucket pull requests, median and mean, before and after a date.",
+                  "Pre-review my branch, in an agent's menu: the agent reviews your branch with the team's review rules before you open the pull request, without publishing anything."
+                ],
+                "fr": [
+                  "Première version : l’outil relecture_dette permet à un agent d’accepter une remarque de relecture comme dette, avec un ticket Jira portant l’étiquette de dette du projet et le lien de la PR.",
+                  "Onglet Dette du projet : les tickets de dette du projet, ouverts d’abord, avec statut, âge et lien, et les compteurs ouverts, fermés et créés ce mois.",
+                  "Onglet Allers-retours : délai jusqu’au merge, commentaires de relecture et tours des dernières PR mergées sur Bitbucket, en médiane et en moyenne, avant et après une date.",
+                  "Pré-relire ma branche, dans le menu d’un agent : l’agent relit votre branche avec les règles de relecture de l’équipe avant que vous ouvriez la PR, sans rien publier."
+                ]
+              }
+            }
+          ]
+        },
         {
           "version": "0.3.0",
           "commit": "2845b83960ab2e835030d0394c08490d286a4d70",
