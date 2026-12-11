@@ -70,5 +70,8 @@
   },
   "relecture": {
     "repository": "https://github.com/sebastien-akki/squadron-relecture"
+  },
+  "taches": {
+    "repository": "https://github.com/sebastien-akki/squadron-taches"
   }
 }
